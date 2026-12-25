@@ -1,5 +1,5 @@
 baseURL = "https://michael18811380328.github.io/MyBlog/"
-languageCode = "zh-cn"
+locale = "zh-cn"
 title = "我的笔记"
 contentDir = "docs"
 disableKinds = ["taxonomy", "term"]

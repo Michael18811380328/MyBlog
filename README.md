@@ -36,6 +36,7 @@ brew install hugo
 
 ```bash
 hugo version
+# hugo v0.173.1+withdeploy darwin/arm64 BuildDate=2026-12-24T13:04:30Z VendorInfo=Homebrew
 ```
 
 本地开发预览：
