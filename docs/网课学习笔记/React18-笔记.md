@@ -12,14 +12,31 @@
 
 尝试用 AI 整理知识点，多实践
 
+​
+
+《React18》笔记总结
+
+这份笔记按照“基础语法—核心生态—项目实战—进阶能力”的路径展开，主要结构如下：
+
+1\. React基础：介绍 JSX、组件、Props、State、表单和 Hooks，建立组件化开发与状态驱动视图的基础。
+
+2\. 状态管理与交互案例：学习 Redux、React-Redux 和 Redux Toolkit，包括同步与异步状态管理、DevTools 调试，并通过外卖点餐案例实现分类切换、商品列表、购物车和金额统计。
+
+3\. 路由与综合项目：学习 React Router 的路由配置、导航、参数传递、嵌套路由和错误页面；再通过记账本项目练习账单管理、底部导航、月度统计和列表交互。
+
+4\. 后台管理项目实战：以管理系统为例，逐步实现项目初始化、登录与 Token 管理、路由权限、页面布局、数据可视化、文章发布、列表筛选分页、删除和编辑等功能，并涉及 API 封装与项目打包优化。
+
+5\. React进阶特性：涵盖 useReducer、useMemo、useCallback、React.memo、Ref 转发、类组件生命周期，以及 Zustand 状态管理。
+
+6\. TypeScript与移动端开发：介绍 React 组件、Props、Hooks 和 Ref 的类型定义；最后使用 React、TypeScript、Vite 和移动端组件库，开发包含频道切换、无限滚动列表和详情页的应用。
+
+整体脉络是：掌握 React 基础 → 学习状态管理与路由 → 完成多类项目实战 → 深入进阶特性与类型安全 → 扩展到移动端开发。
 
 ### 第一天 React 简单介绍
 React 基本概念，JSX，状态管理，传参
 
-
 ### 第二天 表单 props state hooks
 核心是熟练使用 useContext 和 自定义 hooks, 例如手写 useFetch useComments useStations
-
 
 ### Day3-01.Redux快速上手
 #### 核心知识点
@@ -62,7 +79,6 @@ store.dispatch({ type: 'DECREMENT' }); // count: 0
 
 ​
 
-
 ### Day3-02.Redux与React-环境准备
 #### 核心知识点
 
@@ -104,7 +120,6 @@ ReactDOM.createRoot(document.getElementById('root')).render(
 ```
 
 ​
-
 
 ### Day3-03.Redux与React-实现counter
 #### 核心知识点
@@ -154,7 +169,6 @@ function App() {
 
 ​
 
-
 ### Day3-04.Redux与React-提交action传参
 #### 核心知识点
 
@@ -198,7 +212,6 @@ function App() {
 ```
 
 ​
-
 
 ### Day3-05.Redux与React-异步状态操作
 #### 核心知识点
@@ -261,7 +274,6 @@ function User() {
 
 ​
 
-
 ### Day3-06.Redux调试-devtools
 #### 核心知识点
 
@@ -290,7 +302,6 @@ export const store = configureStore({
 ```
 
 ​
-
 
 ### Day3-07.美团案例-案例演示和环境准备
 #### 核心知识点
@@ -327,7 +338,6 @@ export const goods = [
 ```
 
 ​
-
 
 ### Day3-08.美团案例-分类和商品列表渲染
 #### 核心知识点
@@ -410,7 +420,6 @@ export default function GoodsList() {
 
 ​
 
-
 ### Day3-09.美团案例-点击分类激活交互实现
 #### 核心知识点
 
@@ -449,7 +458,6 @@ import classNames from 'classnames';
 
 ​
 
-
 ### Day3-10.美团案例-商品列表切换显示
 #### 核心知识点
 
@@ -484,7 +492,6 @@ export default function GoodsList() {
 ```
 
 ​
-
 
 ### Day3-11.美团案例-添加购物车实现
 #### 核心知识点
@@ -541,7 +548,6 @@ export default function GoodsList() {
 
 ​
 
-
 ### Day3-12.美团案例-统计区域功能实现
 #### 核心知识点
 
@@ -587,7 +593,6 @@ export default function Total() {
 
 ​
 
-
 ### Day3-13.美团案例-购物车列表功能实现
 #### 核心知识点
 
@@ -630,7 +635,6 @@ export default function CartList() {
 ```
 
 ​
-
 
 ### Day3-14.美团案例-控制购物车显示和隐藏
 #### 核心知识点
@@ -710,7 +714,6 @@ export default function CartToggle() {
 
 3. **关键技巧**：通过 reduce 计算购物车总计，利用过滤实现分类商品列表和购物车列表渲染，状态派生属性提升代码复用性。
 
-
 ### Day4-01.ReactRouter-快速开始
 #### 核心知识点
 
@@ -754,7 +757,6 @@ export default App;
 ```
 
 ​
-
 
 ### Day4-02.ReactRouter-抽象路由模块
 #### 核心知识点
@@ -810,7 +812,6 @@ function App() {
 
 ​
 
-
 ### Day4-03.ReactRouter-路由导航跳转
 #### 核心知识点
 
@@ -861,7 +862,6 @@ function Home() {
 ```
 
 ​
-
 
 ### Day4-04.ReactRouter-导航跳转传参
 #### 核心知识点
@@ -928,7 +928,6 @@ function Detail() {
 
 ​
 
-
 ### Day4-05.ReactRouter-嵌套路由配置
 #### 核心知识点
 
@@ -977,7 +976,6 @@ const UserOrder = () => <div>我的订单</div>;
 
 ​
 
-
 ### Day4-06.ReactRouter-默认二级路由配置
 #### 核心知识点
 
@@ -1005,7 +1003,6 @@ const routes = [
 ```
 
 ​
-
 
 ### Day4-07.ReactRouter-404路由配置
 #### 核心知识点
@@ -1039,7 +1036,6 @@ function NotFound() {
 ```
 
 ​
-
 
 ### Day4-08.ReactRouter-2种路由模式
 #### 核心知识点
@@ -1077,7 +1073,6 @@ import { BrowserRouter } from 'react-router-dom';
 
 ​
 
-
 ### Day4-09.记账本-功能演示和环境创建
 #### 核心知识点
 
@@ -1098,18 +1093,17 @@ npm install antd react-router-dom @reduxjs/toolkit react-redux less less-loader
 
 ​
 
-
 ### Day4-10.记账本-配置别名路径@
 #### 核心知识点
 
 1. 配置 `@` 指向 `src` 目录，简化路径导入
-
 2. 使用 `craco` 覆盖 CRA 配置（无需 eject）
 
-#### 精简代码案例
+#### 代码案例
 
 ```text
 # 安装 craco
+
 npm install @craco/craco --save-dev
 ```
 
@@ -1146,7 +1140,6 @@ import Home from '@/pages/Home'; // 替代 ../../pages/Home
 ```
 
 ​
-
 
 ### Day4-11.记账本-数据Mock实现
 #### 核心知识点
@@ -1186,7 +1179,6 @@ export const categoryList = [
 ```
 
 ​
-
 
 ### Day4-12.记账本-整体路由设计
 #### 核心知识点
@@ -1243,7 +1235,6 @@ function App() {
 
 ​
 
-
 ### Day4-13.记账本-antD主题色定制
 #### 核心知识点
 
@@ -1270,7 +1261,6 @@ import '@/assets/styles/antd.less';
 ```
 
 ​
-
 
 ### Day4-14.记账本-Redux管理账目列表
 #### 核心知识点
@@ -1354,7 +1344,6 @@ function Home() {
 
 ​
 
-
 ### Day4-15.记账本-TabBar功能实现
 #### 核心知识点
 
@@ -1414,7 +1403,6 @@ export default function TabBar() {
 
 3. **关键技巧**：404 路由放最后，默认子路由用 `index` 配置，Hash/History 模式按需选择，Redux 抽离账单增删逻辑提升复用性。
 
-
 ### 第五天 案例-记账本
 需求：记账本项目的核心功能完善，包括月度账单统计、账单列表交互、新增账单功能
 
@@ -1429,7 +1417,6 @@ export default function TabBar() {
 3. **新增账单功能**：基于 AntD Form 实现表单联动（类型→分类），完善校验规则，提交后分发 Redux action 更新数据，添加加载状态、提示信息等优化用户体验；
 
 4. **关键技巧**：工具函数抽离数据处理逻辑，React Hooks 监听状态变化实现自动更新，表单重置和路由跳转提升操作流畅性。
-
 
 ### Day5-01.月度账单-统计区域-功能演示和结构搭建
 #### 核心知识点
@@ -1490,7 +1477,6 @@ export default function Statistic() {
 
 ​
 
-
 ### Day5-02.月度账单-统计区域-点击切换时间选择框
 #### 核心知识点
 
@@ -1539,7 +1525,6 @@ export default function Statistic() {
 ```
 
 ​
-
 
 ### Day5-03.月度账单-统计区域-点击确定切换时间显示
 #### 核心知识点
@@ -1598,7 +1583,6 @@ export default function Statistic() {
 
 ​
 
-
 ### Day5-04.月度账单-统计区域-数据按月分组实现
 #### 核心知识点
 
@@ -1641,7 +1625,6 @@ export default function Statistic() {
 ```
 
 ​
-
 
 ### Day5-05.月度账单-统计区域-计算选择月份之后的统计数据
 #### 核心知识点
@@ -1689,7 +1672,6 @@ export default function Statistic() {
 ```
 
 ​
-
 
 ### Day5-06.月度账单-统计区域-初始化渲染统计数据
 #### 核心知识点
@@ -1783,7 +1765,6 @@ export default function Statistic() {
 
 ​
 
-
 ### Day5-07.月度账单-列表区域-单日统计列表实现
 #### 核心知识点
 
@@ -1862,7 +1843,6 @@ export default function Statistic() {
 
 ​
 
-
 ### Day5-08.月度账单-列表区域-单日账单列表渲染显示
 #### 核心知识点
 
@@ -1912,7 +1892,6 @@ export default function Statistic() {
 ```
 
 ​
-
 
 ### Day5-09.月度账单-列表区域-点击切换账单展开和收起
 #### 核心知识点
@@ -1995,7 +1974,6 @@ export default function Statistic() {
 
 ​
 
-
 ### Day5-10.月度账单-账单类型图标组件封装
 #### 核心知识点
 
@@ -2049,7 +2027,6 @@ import BillIcon from '@/components/BillIcon';
 ```
 
 ​
-
 
 ### Day5-11.新增账单-功能熟悉和结构搭建
 #### 核心知识点
@@ -2150,7 +2127,6 @@ export default function AddBill() {
 
 ​
 
-
 ### Day5-12.新增账单-支出和收入功能实现
 #### 核心知识点
 
@@ -2219,7 +2195,6 @@ export default function AddBill() {
 
 ​
 
-
 ### Day5-13.新增账单-新增表单实现
 #### 核心知识点
 
@@ -2283,7 +2258,6 @@ export default function AddBill() {
 ```
 
 ​
-
 
 ### Day5-14.新增账单-收尾优化
 #### 核心知识点
@@ -2442,7 +2416,6 @@ export default function AddBill() {
 
 ​
 
-
 ### 第六天
 本章节聚焦项目工程化配置和登录功能完整实现
 
@@ -2452,7 +2425,6 @@ export default function AddBill() {
 
 ​
 
-
 ### Day6-01.使用CRA初始化项目环境
 ​
 
@@ -2461,7 +2433,6 @@ export default function AddBill() {
 2. 项目目录结构梳理，启动/打包脚本说明
 
 ​
-
 
 ### Day6-02.安装scss包
 #### 核心知识点
@@ -2498,7 +2469,6 @@ import './App.scss';
 
 ​
 
-
 ### Day6-03.安装antDesign
 #### 核心知识点
 
@@ -2532,7 +2502,6 @@ function Login() {
 ```
 
 ​
-
 
 ### Day6-04.配置基础路由Router
 #### 核心知识点
@@ -2583,7 +2552,6 @@ function App() {
 
 ​
 
-
 ### Day6-05.配置别名路径
 #### 核心知识点
 
@@ -2623,7 +2591,6 @@ import request from '@/utils/request';
 ```
 
 ​
-
 
 ### Day6-07.登录-准备静态结构
 #### 核心知识点
@@ -2679,7 +2646,6 @@ export default function Login() {
 
 ​
 
-
 ### Day6-08.登录-表单校验实现
 #### 核心知识点
 
@@ -2724,12 +2690,10 @@ export default function Login() {
 
 ​
 
-
 ### Day6-09.登录-获取表单数据
 #### 核心知识点
 
 1. 使用 `Form.useForm()` 绑定表单实例
-
 2. 监听表单提交事件，获取校验后的表单数据
 
 #### 精简代码案例
@@ -2738,6 +2702,7 @@ export default function Login() {
 // src/pages/Login/index.jsx
 import { Form, Input, Button, Card, message } from 'antd';
 import { UserOutlined, LockOutlined } from '@ant-design/icons';
+
 import './index.scss';
 
 export default function Login() {
@@ -2774,7 +2739,6 @@ export default function Login() {
 ```
 
 ​
-
 
 ### Day6-10.登录-封装request请求模块
 #### 核心知识点
@@ -2836,7 +2800,6 @@ export default request;
 ```
 
 ​
-
 
 ### Day6-11.登录-redux管理token-编写样板代码
 #### 核心知识点
@@ -2928,7 +2891,6 @@ ReactDOM.createRoot(document.getElementById('root')).render(
 
 ​
 
-
 ### Day6-12.登录-redux管理token-实现Token异步获取
 #### 核心知识点
 
@@ -2984,7 +2946,6 @@ export default function Login() {
 
 ​
 
-
 ### Day6-13.登录-redux管理token-实现登录后续逻辑
 #### 核心知识点
 
@@ -3025,7 +2986,6 @@ export default function Login() {
 ```
 
 ​
-
 
 ### Day6-14.登录-Token持久化
 #### 核心知识点
@@ -3081,7 +3041,6 @@ const tokenSlice = createSlice({
 ```
 
 ​
-
 
 ### Day6-15.登录-封装Token的存取删方法
 #### 核心知识点
@@ -3181,10 +3140,8 @@ request.interceptors.request.use(
 
 4. **关键技巧**：路由守卫拦截未登录访问，请求/响应拦截器统一处理 Token 和错误，登录状态联动加载提示、页面跳转提升用户体验。
 
-
 ### 第七天
 本章节主要内容：登录鉴权完善、Layout 布局实现、Echarts 图表集成及 API 封装
-
 
 ### Day7-01.Axios请求头注入Token
 #### 核心知识点
@@ -3252,7 +3209,6 @@ export default request;
 ```
 
 ​
-
 
 ### Day7-02.根据Token控制路由跳转
 #### 核心知识点
@@ -3322,7 +3278,6 @@ export default router;
 ```
 
 ​
-
 
 ### Day7-03.Layout-结构创建和样式reset
 #### 核心知识点
@@ -3421,7 +3376,6 @@ export default function Layout() {
 
 ​
 
-
 ### Day7-04.Layout-二级路由配置
 #### 核心知识点
 
@@ -3463,7 +3417,6 @@ export default router;
 ```
 
 ​
-
 
 ### Day7-05.Layout-点击菜单跳转路由
 #### 核心知识点
@@ -3515,7 +3468,6 @@ export default function Layout() {
 
 ​
 
-
 ### Day7-06.Layout-根据当前路由路径高亮菜单
 #### 核心知识点
 
@@ -3566,7 +3518,6 @@ export default function Layout() {
 ```
 
 ​
-
 
 ### Day7-07.Layout-展示个人信息
 #### 核心知识点
@@ -3624,7 +3575,6 @@ export default function Layout() {
 
 ​
 
-
 ### Day7-08.Layout-退出登录实现
 #### 核心知识点
 
@@ -3679,7 +3629,6 @@ export default function Layout() {
 
 ​
 
-
 ### Day7-09.Layout-处理token失效
 #### 核心知识点
 
@@ -3729,7 +3678,6 @@ export default request;
 ```
 
 ​
-
 
 ### Day7-10.Home-Echarts基础图表渲染
 #### 核心知识点
@@ -3817,7 +3765,6 @@ export default function Home() {
 ```
 
 ​
-
 
 ### Day7-11.Home-Echarts组件封装实现
 #### 核心知识点
@@ -3918,7 +3865,6 @@ export default function Home() {
 ```
 
 ​
-
 
 ### Day7-12.拓展-API模块封装
 #### 核心知识点
@@ -4048,10 +3994,8 @@ export const login = createAsyncThunk(
 
 5. **关键技巧**：防抖处理避免重复跳转，Redux 管理全局状态，工具函数封装通用逻辑，提升项目可维护性和扩展性。
 
-
 ### 第八天
 文章发布/列表功能实现，涵盖富文本编辑器、封面上传、表单提交、表格渲染
-
 
 ### Day8-01.文章发布-功能演示说明
 #### 核心知识点
@@ -4071,7 +4015,6 @@ export const login = createAsyncThunk(
 ```
 
 ​
-
 
 ### Day8-02.基础文章发布-准备基础结构
 核心知识点
@@ -4169,7 +4112,6 @@ export default function ArticleAdd() {
 
 ​
 
-
 ### Day8-03.基础文章发布-准备富文本编辑器
 核心知识点
 
@@ -4260,7 +4202,6 @@ import TinymceEditor from '@/components/TinymceEditor';
 
 ​
 
-
 ### Day8-04.基础文章发布-频道列表获取渲染
 核心知识点
 
@@ -4343,7 +4284,6 @@ export default function ArticleAdd() {
 
 ​
 
-
 ### Day8-05.基础文章发布-收集表单数据提交表单
 核心知识点
 
@@ -4423,7 +4363,6 @@ export default function ArticleAdd() {
 ```
 
 ​
-
 
 ### Day8-06.文章封面-上传文章封面基础实现
 ## Day8-06.文章封面-上传文章封面基础实现
@@ -4563,19 +4502,17 @@ import { Form, Radio } from 'antd';
 
 ​
 
-
 ### Day8-07.文章封面-实现切换封面类型
 ## Day8-07.文章封面-实现切换封面类型
 
 #### 核心知识点
 
 1. 监听封面类型切换，动态调整上传组件的数量限制
-
 2. 切换类型时清空原有图片，重置表单校验
 
 #### 精简代码案例
 
-```
+```javascript
 // src/pages/Article/Add.jsx 封面类型切换逻辑
 import { useEffect } from 'react';
 export default function ArticleAdd() {
@@ -4631,7 +4568,6 @@ export default function ArticleAdd() {
 ```
 
 ​
-
 
 ### Day8-08.文章封面-控制上传图片的数量
 ## Day8-08.文章封面-控制上传图片的数量
@@ -4701,7 +4637,6 @@ export default function UploadImage({ limit = 1, onChange, value = [] }) {
 
 ​
 
-
 ### Day8-09.文章封面-发布带封面的文章
 ## Day8-09.文章封面-发布带封面的文章
 
@@ -4754,7 +4689,6 @@ const handleSubmit = async (values) => {
 ```
 
 ​
-
 
 ### Day8-10.文章列表-功能描述和结构创建
 ## Day8-10.文章列表-功能描述和结构创建
@@ -4938,7 +4872,6 @@ export default function ArticleList() {
 
 ​
 
-
 ### Day8-11.文章列表-通过自定义hook获取频道列表
 ## Day8-11.文章列表-通过自定义hook获取频道列表
 
@@ -4998,7 +4931,6 @@ export default function ArticleList() {
 ```
 
 ​
-
 
 ### Day8-12.文章列表-渲染table表格
 ## Day8-12.文章列表-渲染table表格
@@ -5146,7 +5078,6 @@ export default function ArticleList() {
 
 ​
 
-
 ### Day8-13.文章列表-适配文章状态
 ## Day8-13.文章列表-适配文章状态
 
@@ -5216,10 +5147,8 @@ export default function ArticleList() {
 
 4. **工程化技巧**：接口按模块封装，状态/配置抽离为常量，自定义 Hook 复用数据逻辑，加载/空数据状态优化用户体验，符合企业级内容管理系统开发规范。
 
-
 ### 第九天
 文章列表功能完善、编辑文章实现及项目打包优化，覆盖筛选/分页/删除/编辑核心业务，以及生产环境打包的性能优化手段
-
 
 ### Day9-01.文章列表-筛选功能实现
 ## Day9-01.文章列表-筛选功能实现
@@ -5378,7 +5307,6 @@ export default function ArticleList() {
 
 ​
 
-
 ### Day9-02.文章列表-分页功能实现
 ## Day9-02.文章列表-分页功能实现
 
@@ -5454,7 +5382,6 @@ export default function ArticleList() {
 ```
 
 ​
-
 
 ### Day9-03.文章列表-删除功能实现
 ## Day9-03.文章列表-删除功能实现
@@ -5565,7 +5492,6 @@ export default function ArticleList() {
 
 ​
 
-
 ### Day9-04.文章列表-携带id跳转到编辑页
 ## Day9-04.文章列表-携带id跳转到编辑页
 
@@ -5609,7 +5535,6 @@ export default function ArticleList() {
 ```
 
 ​
-
 
 ### Day9-05.编辑文章-回填基础数据
 ## Day9-05.编辑文章-回填基础数据
@@ -5741,7 +5666,6 @@ export default function ArticleEdit() {
 
 ​
 
-
 ### Day9-06.编辑文章-回填封面信息
 ## Day9-06.编辑文章-回填封面信息
 
@@ -5828,7 +5752,6 @@ export default function ArticleEdit() {
 ```
 
 ​
-
 
 ### Day9-07.编辑文章-根据id适配编辑和新增状态
 ## Day9-07.编辑文章-根据id适配编辑和新增状态
@@ -5973,7 +5896,6 @@ const router = createBrowserRouter([
 
 ​
 
-
 ### Day9-08.编辑文章-更新文章
 ## Day9-08.编辑文章-更新文章
 
@@ -6008,7 +5930,6 @@ export const updateArticleAPI = (id, data) => {
 
 ​
 
-
 ### Day9-09.项目打包-基础打包和本地预览
 ## Day9-09.项目打包-基础打包和本地预览
 
@@ -6038,7 +5959,6 @@ serve -s build -p 3001
 ```
 
 ​
-
 
 ### Day9-10.打包优化-配置路由懒加载
 ## Day9-10.打包优化-配置路由懒加载
@@ -6123,7 +6043,6 @@ export default router;
 
 ​
 
-
 ### Day9-11.打包优化-包体积可视化分析
 ## Day9-11.打包优化-包体积可视化分析
 
@@ -6157,7 +6076,6 @@ npm run analyze
 ```
 
 ​
-
 
 ### Day9-12.打包优化-CDN配置
 ## Day9-12.打包优化-CDN配置
@@ -6233,10 +6151,8 @@ npm run build
 
 4. **工程化价值**：统一表单/列表逻辑，适配新增/编辑状态，打包优化提升生产环境加载性能，符合企业级项目交付标准。
 
-
 ### 第十天
 这份规划聚焦 React 高级 Hooks、类组件核心特性及 Zustand 状态管理，从性能优化 Hooks 到类组件生命周期，再到轻量级状态管理方案，覆盖 React 进阶开发必备知识点，代码示例简洁易懂，突出核心用法。
-
 
 ### Day10-01.useReducer
 ## Day10-01.useReducer
@@ -6290,7 +6206,6 @@ export default Counter;
 
 * **适用场景**：状态逻辑复杂（多个子值/状态依赖前一个状态）、状态更新逻辑需要复用
 
-
 ### Day10-02.useMemo
 ## Day10-02.useMemo
 
@@ -6339,7 +6254,6 @@ export default UseMemoDemo;
 
 ​
 
-
 ### Day10-03.React.memo-基础使用
 ## Day10-03.React.memo-基础使用
 
@@ -6386,7 +6300,6 @@ export default MemoDemo;
 * **默认行为**：浅比较 props 对象的所有属性
 
 * **适用场景**：纯展示组件、父组件频繁重渲染但子组件 props 不变
-
 
 ### Day10-04.React.memo-props比较机制说明
 ## Day10-04.React.memo-props比较机制说明
@@ -6442,7 +6355,6 @@ export default MemoCompareDemo;
 * **自定义比较函数**：返回 `true` 表示 props 未变（不重渲染），返回 `false` 表示 props 变化（重渲染）
 
 * **性能权衡**：自定义比较函数复杂时，可能抵消缓存带来的性能收益
-
 
 ### Day10-05.useCallback
 ## Day10-05.useCallback
@@ -6501,7 +6413,6 @@ export default UseCallbackDemo;
 
 * **最佳实践**：配合函数式更新（`setState(prev => newState)`）减少依赖
 
-
 ### Day10-06.React-forwardRef
 ## Day10-06.React.forwardRef
 
@@ -6546,7 +6457,6 @@ export default ForwardRefDemo;
 * **适用场景**：需要父组件操作子组件 DOM 元素（如聚焦输入框、滚动到指定位置）
 
 ​
-
 
 ### Day10-07.useInperativeHandle
 ## Day10-07.useImperativeHandle
@@ -6610,20 +6520,19 @@ export default UseImperativeHandleDemo;
 
 * **适用场景**：需要父组件调用子组件的特定方法（而非直接操作 DOM）
 
-
 ### Day10-08.Class类组件-基础结构
 ## Day10-08.Class类组件-基础结构
 
 #### 核心知识点
 
 1. 类组件是 React 早期的组件形式，基于 ES6 Class 实现
-
 2. 核心特性：继承 `React.Component`、`render` 方法、`this.state` 管理状态
 
 #### 精简代码案例
 
-```
+```javascript
 import React from 'react';
+
 // 类组件基础结构
 class Counter extends React.Component {
   // 1. 构造函数：初始化状态、绑定方法
@@ -6664,21 +6573,20 @@ class Counter extends React.Component {
     );
   }
 }
+
 // 使用类组件
 function ClassComponentDemo() {
   return <Counter title="类组件计数器" />;
 }
+
 export default ClassComponentDemo;
 ```
 
 #### 关键说明
 
 * **核心要求**：必须继承 `React.Component`，必须实现 `render` 方法
-
 * **状态管理**：通过 `this.state` 初始化，`this.setState()` 更新（异步更新）
-
 * **this 绑定**：构造函数绑定/箭头函数方法/内联箭头函数（推荐箭头函数方法）
-
 
 ### Day10-09.类组件生命周期函数
 ## Day10-09.类组件生命周期函数
@@ -6773,7 +6681,6 @@ graph TD
 
 * **核心用途**：
 
-
 ### Day10-10.类组件的组件通信说明
 ## Day10-10.类组件的组件通信说明
 
@@ -6782,15 +6689,14 @@ graph TD
 类组件通信方式与函数组件类似，但语法不同，核心方式：
 
 1. 父传子：props
-
 2. 子传父：回调函数
-
 3. 跨组件：Context/Redux/Zustand
 
 #### 精简代码案例
 
-```
+```javascript
 import React from 'react';
+
 // 1. 父传子：通过 props 传递数据
 class Child extends React.Component {
   render() {
@@ -6805,6 +6711,7 @@ class Child extends React.Component {
     );
   }
 }
+
 // 2. 子传父：通过回调函数
 class Parent extends React.Component {
   constructor(props) {
@@ -6833,9 +6740,13 @@ class Parent extends React.Component {
     );
   }
 }
+
 // 3. Context 跨组件通信
+
 // 创建 Context
 const UserContext = React.createContext();
+
+
 // 上层组件：提供 Context
 class ContextProvider extends React.Component {
   state = {
@@ -6852,6 +6763,7 @@ class ContextProvider extends React.Component {
     );
   }
 }
+
 // 深层子组件：消费 Context
 class DeepChild extends React.Component {
   // 方式1：static contextType
@@ -6870,6 +6782,7 @@ class DeepChild extends React.Component {
     );
   }
 }
+
 // 方式2：Consumer 方式（适用于多个 Context）
 // <UserContext.Consumer>
 //   {value => (
@@ -6890,19 +6803,11 @@ export default ClassComponentCommunication;
 #### 关键说明
 
 * **父传子**：类组件通过 `this.props` 接收父组件传递的数据
-
 * **子传父**：父组件传递回调函数给子组件，子组件调用该函数传递数据
-
 * **Context 通信**：
-
   * 类组件可通过 `static contextType` 接收单个 Context
-
   * 多个 Context 需使用 `Context.Consumer`
-
   * 函数组件使用 `useContext`，类组件无此 Hook
-
-  * ​
-
 
 ### Day10-11.zustand-基础用法
 ## Day10-11.zustand-基础用法
@@ -6910,7 +6815,6 @@ export default ClassComponentCommunication;
 #### 核心知识点
 
 1. Zustand 是轻量级状态管理库，比 Redux 更简洁，无需 Provider 包裹
-
 2. 核心特性：简单 API、支持中间件、Immutable 状态、React 无关（可用于任何 JS 环境）
 
 #### 精简代码案例
@@ -6920,8 +6824,9 @@ export default ClassComponentCommunication;
 npm install zustand --save
 ```
 
-```
+```javascript
 import { create } from 'zustand';
+
 // 1. 创建 store
 const useCounterStore = create((set) => ({
   // 状态
@@ -6934,6 +6839,7 @@ const useCounterStore = create((set) => ({
   reset: () => set({ count: 0 }),
   updateMessage: (newMsg) => set({ message: newMsg })
 }));
+
 // 2. 组件中使用 store
 function ZustandBasic() {
   // 方式1：获取整个 store
@@ -6961,17 +6867,15 @@ function ZustandBasic() {
     </div>
   );
 }
+
 export default ZustandBasic;
 ```
 
 #### 关键说明
 
 * **创建 store**：`create((set, get) => ({ 状态, 方法 }))`
-
 * **使用 store**：`useStore(selector)` 选择需要的状态/方法，避免不必要的重渲染
-
 * **核心优势**：无需 Provider、API 简洁、自动优化重渲染
-
 
 ### Day10-12.zustand-异步支持
 ## Day10-12.zustand-异步支持
@@ -6979,13 +6883,14 @@ export default ZustandBasic;
 #### 核心知识点
 
 1. Zustand 天然支持异步 action，无需中间件
-
 2. 异步操作：在 action 中执行异步逻辑，完成后调用 `set` 更新状态
 
 #### 精简代码案例
 
-```
+```javascript
 import { create } from 'zustand';
+
+
 // 创建带异步 action 的 store
 const useUserStore = create((set) => ({
   // 状态
@@ -7018,6 +6923,8 @@ const useUserStore = create((set) => ({
   // 退出登录
   logout: () => set({ user: null })
 }));
+
+
 // 组件中使用异步 action
 function ZustandAsync() {
   const user = useUserStore((state) => state.user);
@@ -7058,15 +6965,11 @@ export default ZustandAsync;
 #### 关键说明
 
 * **异步 action**：直接在 action 中使用 `async/await`
-
 * **加载状态管理**：通过 `loading` 状态控制 UI 加载态
-
 * **错误处理**：捕获异步错误，更新 `error` 状态，方便组件展示错误信息
-
 * **返回值**：异步 action 可返回结果，组件中可 await 获取
 
 ​
-
 
 ### Day10-13.zustand-切片模式
 ## Day10-13.zustand-切片模式
@@ -7074,12 +6977,11 @@ export default ZustandAsync;
 #### 核心知识点
 
 1. 切片模式：将大型 store 拆分为多个小切片（slice），便于维护
-
 2. 支持组合多个切片，实现模块化状态管理
 
 #### 精简代码案例
 
-```
+```javascript
 import { create } from 'zustand';
 // 1. 定义切片
 // 计数器切片
@@ -7088,12 +6990,14 @@ const createCounterSlice = (set) => ({
   increment: () => set((state) => ({ count: state.count + 1 })),
   decrement: () => set((state) => ({ count: state.count - 1 }))
 });
+
 // 用户切片
 const createUserSlice = (set) => ({
   user: null,
   setUser: (user) => set({ user }),
   logout: () => set({ user: null })
 });
+
 // 文章切片
 const createArticleSlice = (set) => ({
   articles: [],
@@ -7112,12 +7016,14 @@ const createArticleSlice = (set) => ({
     set({ articles, loading: false });
   }
 });
+
 // 2. 组合切片创建 store
 const useAppStore = create((...a) => ({
   ...createCounterSlice(...a),
   ...createUserSlice(...a),
   ...createArticleSlice(...a)
 }));
+
 // 3. 组件中使用切片状态
 function ZustandSlice() {
   // 计数器切片
@@ -7173,51 +7079,31 @@ export default ZustandSlice;
 #### 关键说明
 
 * **切片拆分**：按业务模块拆分 store，每个切片负责自己的状态和 action
-
 * **组合切片**：创建 store 时合并所有切片，保持 API 统一
-
 * **优势**：
-
   * 模块化：便于多人协作和维护
-
   * 按需引入：组件可只获取需要的切片状态
-
   * 可复用：切片可在多个项目中复用
-
 * **进阶用法**：可结合 `zustand/middleware` 实现持久化、日志等功能
 
 #### 总结
 
 1. **性能优化 Hooks**：
-
    1. `useMemo` 缓存计算结果，`useCallback` 缓存函数引用，`React.memo` 缓存组件
-
    2. 核心目标：减少不必要的计算和重渲染，提升性能
-
 2. **Ref 相关**：
-
    1. `forwardRef` 转发 ref，`useImperativeHandle` 自定义暴露的接口，增强封装性
-
 3. **类组件核心**：
-
    1. 基础结构：继承 `React.Component`，`render` 方法必实现，`setState` 更新状态
-
    2. 生命周期：挂载/更新/卸载三个阶段，重点关注副作用的初始化和清理
-
    3. 组件通信：props 父传子、回调函数子传父、Context 跨组件通信
-
 4. **Zustand 状态管理**：
-
    1. 轻量级替代 Redux，无需 Provider，API 简洁
-
    2. 支持异步 action、切片模式，适合中大型项目的状态管理
-
    3. 切片模式实现模块化，便于维护和复用
-
 
 ### 第十一天
 React 与 TypeScript 结合的核心用法，从环境搭建到 Hooks/Props/Ref 的类型定义，覆盖 TS 在 React 开发中的高频场景，代码示例简洁且贴近实战，帮助你快速掌握类型安全的 React 开发方式
-
 
 ### Day11-01.React+TS基础环境创建
 #### 核心知识点
@@ -7252,17 +7138,15 @@ npm start
 
 * `tsconfig.json`：默认配置已满足基础开发，可根据需求调整（如 `strict: true` 开启严格模式）
 
-
 ### Day11-02.useState-自动推导
 #### 核心知识点
 
 1. TypeScript 能自动推导 `useState` 的状态类型，无需手动指定
-
 2. 基础类型（string/number/boolean/数组/对象）均可自动推导
 
 #### 精简代码案例
 
-```text
+```javascript
 import { useState } from 'react';
 
 function StateAutoInfer() {
@@ -7310,22 +7194,18 @@ export default StateAutoInfer;
 #### 关键说明
 
 * TS 自动推导基于 `useState` 的初始值类型
-
 * 推导后的状态/更新函数会有严格的类型校验，避免类型错误
-
 * 开发阶段即可发现类型问题，无需等到运行时
-
 
 ### Day11-03.useState-泛型参数
 #### 核心知识点
 
 1. 当自动推导不满足需求时（如初始值为空，后续赋值不同类型），需手动指定泛型参数
-
 2. 语法：`useState<类型>(初始值)`
 
 #### 精简代码案例
 
-```text
+```javascript
 import { useState } from 'react';
 
 // 定义接口（推荐：复杂类型抽离为接口/类型别名）
@@ -7374,24 +7254,19 @@ export default StateGeneric;
 #### 关键说明
 
 * **泛型语法**：`<类型>` 明确指定状态类型，优先级高于自动推导
-
 * **联合类型**：`type1 | type2` 表示状态可以是多种类型之一
-
 * **接口/类型别名**：复杂对象类型推荐抽离为接口，提高复用性和可读性
-
 * **适用场景**：自动推导不准确、需要联合类型、初始值为空但后续有明确类型
-
 
 ### Day11-04.useState-初始值为null
 #### 核心知识点
 
 1. 初始值为 `null` 时，TS 无法自动推导后续类型，必须手动指定泛型
-
 2. 常用场景：异步数据加载（初始为 null，加载完成后为具体类型）
 
 #### 精简代码案例
 
-```text
+```javascript
 import { useState, useEffect } from 'react';
 
 interface Article {
@@ -7453,13 +7328,9 @@ export default StateNullInitial;
 #### 关键说明
 
 * **泛型指定**：`useState<类型 | null>(null)` 明确状态可以是目标类型或 null
-
 * **可选链操作符**：`article?.title` 避免访问 null/ 属性时报错
-
 * **类型守卫**：`if (article)` 缩小类型范围，TS 会识别 article 此时不为 null
-
 * **常用场景**：异步数据加载、表单重置、条件渲染的状态
-
 
 ### Day11-05.Props与TS-基础使用
 #### 核心知识点
@@ -7565,7 +7436,6 @@ export default PropsBasic;
 * 方式2：使用 `defaultProps`（TS 中仍需标记属性为可选）
 
 * **类型校验**：传递不符合类型的 Props 时，TS 会在开发阶段报错，提前发现问题
-
 
 ### Day11-06.Props与TS-特殊的children属性
 #### 核心知识点
@@ -7684,17 +7554,15 @@ export default PropsChildren;
 
 ​
 
-
 ### Day11-07.props与TS-为事件prop添加类型
 #### 核心知识点
 
 1. 为事件回调 Props 定义精确的类型，包含事件对象的类型
-
 2. React 提供了内置的事件类型（如 `React.MouseEvent`、`React.ChangeEvent`）
 
 #### 精简代码案例
 
-```text
+```javascript
 import React, { useState } from 'react';
 
 // 1. 定义事件相关的 Props 类型
@@ -7778,29 +7646,17 @@ export default PropsEvent;
 #### 关键说明
 
 * **常用事件类型**：
-
   * 点击事件：`React.MouseEvent<HTMLElement>`
-
   * 输入变化：`React.ChangeEvent<HTMLInputElement>`
-
   * 表单提交：`React.FormEvent<HTMLFormElement>`
-
   * 键盘事件：`React.KeyboardEvent<HTMLElement>`
-
 * **泛型参数**：`<HTMLInputElement>` 指定事件目标的 DOM 元素类型，TS 会提供精确的属性提示
-
 * **事件回调参数**：
-
   * 可仅传递事件对象
-
   * 可传递事件对象 + 自定义参数（如当前值）
-
 * **优势**：
-
   * 事件对象的属性有精确提示（如 `e.target.value`）
-
   * 避免访问不存在的属性（如 `e.target.val`）
-
   * 回调函数的参数类型明确，调用时不会传错
 
 ​
@@ -7809,17 +7665,15 @@ export default PropsEvent;
 
 ​
 
-
 ### Day11-08.useRef与TS
 #### 核心知识点
 
 1. `useRef` 在 TS 中有两种常用场景：
-
 2. 关键：通过泛型指定 ref 的类型，避免 `any` 类型
 
 #### 精简代码案例
 
-```text
+```javascript
 import { useState, useRef, useEffect } from 'react';
 
 function UseRefWithTS() {
@@ -7900,7 +7754,7 @@ export default UseRefWithTS;
 
 ​
 
-```text
+```javascript
 import { forwardRef, useRef, useImperativeHandle } from 'react';
 
 // 定义暴露给父组件的方法类型
@@ -7980,65 +7834,37 @@ export default RefAdvanced;
 #### 关键说明
 
 * **DOM 元素 ref**：
-
   * 泛型：`useRef<HTMLInputElement>(null)`
-
   * 初始值：必须为 `null`（DOM 元素挂载前 ref 为空）
-
   * 访问：使用可选链 `ref.current?.method()` 避免 null 报错
-
 * **存储可变值 ref**：
-
   * 泛型：`useRef<number | null>(null)`（根据存储值类型指定）
-
   * 常用场景：定时器 ID、上一次的状态值、无需触发重渲染的可变值
-
 * **forwardRef 泛型**：
-
   * 语法：`forwardRef<RefType, PropsType>((props, ref) => {})`
-
   * 第一个泛型：ref 的类型
-
   * 第二个泛型：Props 的类型
-
 * **useImperativeHandle**：
-
   * 泛型：自动推导暴露的方法类型
-
   * 优势：精确控制暴露给父组件的方法，避免暴露整个 DOM 元素
 
 #### 总结
 
 1. **useState 与 TS**：
-
    1. 基础类型自动推导，复杂类型/联合类型/初始值为 null 需手动指定泛型
-
    2. 初始值为 null 时，使用 `类型 | null` 泛型，配合可选链/类型守卫使用
-
 2. **Props 与 TS**：
-
    1. 使用接口/类型别名定义 Props 类型，`React.FC<PropsType>` 简化组件类型
-
    2. children 属性：`React.FC` 自动包含 `React.ReactNode`，可手动限制类型
-
    3. 事件 Props：使用 React 内置事件类型（如 `React.ChangeEvent`），指定目标元素类型
-
 3. **useRef 与 TS**：
-
    1. DOM 元素 ref：指定具体的 DOM 元素类型（如 `HTMLInputElement`）
-
    2. 可变值 ref：指定存储值的类型，用于定时器 ID/上一次状态等
-
    3. forwardRef + useImperativeHandle：精确控制暴露给父组件的 ref 接口
-
 4. **核心优势**：
-
    1. 开发阶段发现类型错误，减少运行时 bug
-
    2. 代码提示更精确，提升开发效率
-
    3. 类型文档化，便于团队协作和维护
-
 
 ### 第十二天
 React 移动端实战项目开发全流程，从环境搭建到功能实现，结合 TypeScript、Ant Design Mobile、Axios 等核心技术，完成一个具备频道切换、列表无限加载、详情页跳转的移动端新闻/内容类应用，帮助你打通 React 实战开发的最后一公里。
@@ -8066,7 +7892,6 @@ src/
 ```
 
 ​
-
 
 ### Day12-01.项目环境创建
 #### 核心知识点
@@ -8099,7 +7924,6 @@ npm run dev
 
 * TypeScript 配置：`tsconfig.json`（Vite 已默认配置好基础规则）
 
-
 ### Day12-02.安装antDesignMobile
 #### 核心知识点
 
@@ -8117,7 +7941,7 @@ npm install unplugin-vue-components unplugin-auto-import --save-dev
 
 #### 配置按需导入（vite.config.ts）
 
-```text
+```javascript
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import AutoImport from 'unplugin-auto-import/vite'
@@ -8142,7 +7966,7 @@ export default defineConfig({
 
 #### 使用（App.tsx）
 
-```text
+```javascript
 import { Button } from 'antd-mobile'
 
 function App() {
@@ -8158,7 +7982,6 @@ export default App
 
 ​
 
-
 ### Day12-03.配置基础路由
 #### 核心知识点
 
@@ -8172,7 +7995,7 @@ npm install react-router-dom --save
 
 #### 1. 创建路由配置文件（src/router/index.tsx）
 
-```text
+```javascript
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import { Suspense, lazy } from 'react'
 import { Loading } from 'antd-mobile'
@@ -8214,7 +8037,7 @@ export const AppRouter = () => <RouterProvider router={router} />
 
 #### 2. 配置入口文件（src/main.tsx）
 
-```text
+```javascript
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { AppRouter } from './router'
@@ -8230,9 +8053,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
 #### 3. 创建基础页面
 
 * `src/pages/Home/index.tsx`（首页）
-
 * `src/pages/Detail/index.tsx`（详情页）
-
 
 ### Day12-04.配置路径别名
 #### 核心知识点
@@ -8241,7 +8062,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
 
 #### 配置步骤（vite.config.ts）
 
-```text
+```javascript
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import path from 'path' // 需要安装 @types/node：npm install @types/node --save-dev
@@ -8259,7 +8080,7 @@ export default defineConfig({
 
 #### 配置 tsconfig.json（让 TS 识别别名）
 
-```text
+```javascript
 {
   "compilerOptions": {
     // ... 其他配置
@@ -8273,15 +8094,15 @@ export default defineConfig({
 
 #### 使用示例
 
-```text
+```javascript
 // 之前：import Home from './src/pages/Home'
 // 之后：import Home from '@/pages/Home'
+
 import { getChannels } from '@/api/channel'
 import { useHomeData } from '@/hooks/useHomeData'
 ```
 
 ​
-
 
 ### Day12-05.axios插件安装配置
 #### 核心知识点
@@ -8300,7 +8121,7 @@ npm install @types/axios --save-dev
 
 #### 创建 Axios 实例（src/utils/request.ts）
 
-```text
+```javascript
 import axios from 'axios'
 import { Toast } from 'antd-mobile'
 
@@ -8357,7 +8178,6 @@ VITE_API_BASE_URL = 'https://api.example.com'
 
 ​
 
-
 ### Day12-06.API模块封装-axios配合ts使用
 #### 核心知识点
 
@@ -8365,7 +8185,7 @@ VITE_API_BASE_URL = 'https://api.example.com'
 
 #### 1. 创建类型定义（src/types/channel.ts）
 
-```text
+```javascript
 // 频道类型
 export interface Channel {
   id: number
@@ -8382,7 +8202,7 @@ export interface ChannelListResponse {
 
 #### 2. 创建文章类型（src/types/article.ts）
 
-```text
+```javascript
 // 文章项类型
 export interface Article {
   id: number
@@ -8421,7 +8241,7 @@ export interface ArticleDetailResponse {
 
 #### 3. 封装频道 API（src/api/channel.ts）
 
-```text
+```javascript
 import request from '@/utils/request'
 import type { ChannelListResponse } from '@/types/channel'
 
@@ -8435,7 +8255,7 @@ export const getChannels = () => {
 
 #### 4. 封装文章 API（src/api/article.ts）
 
-```text
+```javascript
 import request from '@/utils/request'
 import type { ArticleListParams, ArticleListResponse, ArticleDetailResponse } from '@/types/article'
 
@@ -8458,7 +8278,6 @@ export const getArticleDetail = (id: number) => {
 
 ​
 
-
 ### Day12-07.Home模块-channels基础数据渲染
 #### 核心知识点
 
@@ -8466,7 +8285,7 @@ export const getArticleDetail = (id: number) => {
 
 #### 首页实现（src/pages/Home/index.tsx）
 
-```text
+```javascript
 import { useState, useEffect } from 'react'
 import { Tabs, List, InfiniteScroll, Toast } from 'antd-mobile'
 import { getChannels } from '@/api/channel'
@@ -8534,7 +8353,6 @@ export default Home
 
 ​
 
-
 ### Day12-08.Home模块-channels-hooks优化
 #### 核心知识点
 
@@ -8542,7 +8360,7 @@ export default Home
 
 #### 创建自定义 Hook（src/hooks/useChannels.ts）
 
-```text
+```javascript
 import { useState, useEffect } from 'react'
 import { getChannels } from '@/api/channel'
 import type { Channel } from '@/types/channel'
@@ -8595,7 +8413,7 @@ export const useChannels = () => {
 
 #### 优化首页组件（src/pages/Home/index.tsx）
 
-```text
+```javascript
 import { useChannels } from '@/hooks/useChannels'
 import { Tabs } from 'antd-mobile'
 
@@ -8639,7 +8457,6 @@ export default Home
 
 ​
 
-
 ### Day12-09.Home模块-List-列表数据获取渲染
 #### 核心知识点
 
@@ -8647,7 +8464,7 @@ export default Home
 
 #### 创建文章列表 Hook（src/hooks/useArticleList.ts）
 
-```text
+```javascript
 import { useState, useEffect } from 'react'
 import { getArticleList } from '@/api/article'
 import type { Article, ArticleListParams } from '@/types/article'
@@ -8724,7 +8541,7 @@ export const useArticleList = (channelId: number) => {
 
 #### 实现文章列表组件（src/pages/Home/ArticleList.tsx）
 
-```text
+```javascript
 import { useArticleList } from '@/hooks/useArticleList'
 import { List, InfiniteScroll, Skeleton } from 'antd-mobile'
 import { useNavigate } from 'react-router-dom'
@@ -8803,7 +8620,7 @@ export default ArticleList
 
 #### 更新首页组件（src/pages/Home/index.tsx）
 
-```text
+```javascript
 import { useChannels } from '@/hooks/useChannels'
 import { Tabs } from 'antd-mobile'
 import ArticleList from './ArticleList'
@@ -8836,7 +8653,6 @@ export default Home
 ```
 
 ​
-
 
 ### Day12-10.Home模块-List无限加载实现
 #### 核心知识点
@@ -8875,7 +8691,6 @@ export default Home
 
    * 空状态：无数据时展示友好提示
 
-
 ### Day12-11.详情模块-路由跳转&数据渲染
 #### 核心知识点
 
@@ -8883,7 +8698,7 @@ export default Home
 
 #### 详情页实现（src/pages/Detail/index.tsx）
 
-```text
+```javascript
 import { useState, useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { getArticleDetail } from '@/api/article'
@@ -8987,17 +8802,11 @@ export default Detail
 #### 关键说明
 
 1. **路由参数**：使用 `useParams` 获取详情页的文章 ID，指定泛型 `{ id: string }` 实现类型安全
-
 2. **数据渲染**：
-
    1. 加载中展示骨架屏
-
    2. 数据为空时展示友好提示
-
    3. 文章内容使用 `dangerouslySetInnerHTML` 渲染 HTML 内容
-
 3. **导航**：使用 `useNavigate` 实现返回上一页功能
-
 
 ### React入门到实战完结篇
 ## 总结
@@ -9055,5 +8864,4 @@ export default Detail
 5. 跨端开发：结合 React Native 实现跨平台应用
 
 至此，React 入门到实战的核心内容已全部完成，你已具备独立开发 React 前端项目的能力，可基于此项目模板扩展更多功能，或尝试开发自己的实战项目。
-
 

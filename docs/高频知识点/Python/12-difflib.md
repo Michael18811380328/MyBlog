@@ -2,7 +2,9 @@
 
 [https://docs.python.org/3/library/difflib.html](https://docs.python.org/3/library/difflib.html "https://docs.python.org/3/library/difflib.html")
 
-difflib 是 Python 的标准库，用于比较序列差异并生成可读报告。它提供差异比较、格式化、序列匹配等功能，适用于文本比较、版本控制等场景。通过Differ、HTMLFormatter等类，可以实现从简单到复杂的差异展示，如HTML差异报告和最长匹配子序列分析。
+difflib 是 Python 的标准库，用于比较序列差异并生成可读报告。
+
+它提供差异比较、格式化、序列匹配等功能，适用于文本比较、版本控制等场景。通过Differ、HTMLFormatter等类，可以实现从简单到复杂的差异展示，如HTML差异报告和最长匹配子序列分析。
 
 使用`difflib.Differ()`类，可以比较两个字符串或文件，并生成一个差异对象。这个对象包含了两个序列之间的差异，并且可以方便地转化为人类可读的格式。
 

@@ -669,7 +669,7 @@ export { isMatch };
 ### 0011-maxArea.js
 ​
 
-```text
+```javascript
 // 11
 // 给定 n 个非负整数 a1，a2，...，an，每个数代表坐标中的一个点 (i, ai) 。在坐标内画 n 条垂直线，
 // 垂直线 i 的两个端点分别为 (i, ai) 和 (i, 0)。找出其中的两条线，使得它们与 x 轴共同构成的容器可以容纳最多的水。
@@ -735,7 +735,7 @@ export { maxArea, maxArea2 };
 ### 0012-intToRoman.js
 ​
 
-```text
+```javascript
 // 12-罗马数字包含以下七种字符： I， V， X， L，C，D 和 M。
 // 字符          数值
 // I             1
@@ -921,10 +921,9 @@ export { romanToInt, romanToInt2 };
 
 
 ### 0014-longestCommonPrefix.js
-​
+14-编写一个函数来查找字符串数组中的最长公共前缀。
 
-```text
-// 14-编写一个函数来查找字符串数组中的最长公共前缀。
+```javascript
 // 给定一个字符串数组，返回公共前缀(字符串都是小写)
 // Write a function to find the longest common prefix string amongst an array of strings.
 // https://leetcode.com/problems/longest-common-prefix/description/
@@ -1012,7 +1011,7 @@ export { longestCommonPrefix, longestCommonPrefixPro, findLongestCommonPrefix };
 ### 0015-threeSum.js
 ​
 
-```text
+```javascript
 /**
  * @param {number[]} nums
  * @return {number[][]}
@@ -1106,7 +1105,7 @@ export { threeSum, threeSumTmp };
 ### 0017-letterCombinations.js
 ​
 
-```text
+```javascript
 // 17 电话号码九键字母组合
 // 在九键按键电话，写短信需要对应（2-9分别对应字母）
 // 给定一个仅包含数字 2-9 的字符串，返回所有它能表示的字母组合。给出数字到字母的映射如下（与电话按键相同）。注意 1 不对应任何字母。
@@ -1166,7 +1165,7 @@ export { letterCombinations };
 ### 0018-fourSum.js
 ​
 
-```text
+```javascript
 // 18 四数之和
 // 给定一个包含 n 个整数的数组 nums（有重复值） 和一个目标值 target，判断 nums 中是否存在四个元素 a，b，c 和 d ，使得 a + b + c + d 的值与 target 相等？找出所有满足条件且不重复的四元组。答案中不可以包含重复的四元组。
 
@@ -1232,7 +1231,7 @@ export { fourSum };
 ### 0020-valid-parenthese.js
 ​
 
-```text
+```javascript
 // 检测括号有效性
 // 如果是左半部分，不用管，直接放在另一个字符串；
 // 如果是右半部分，必须在左边找到这个对应的字符串，位置需要正确，然后删除，否则返回false
@@ -1801,7 +1800,6 @@ SnapshotArray.prototype.get = function(index, snap_id) {
  * 然后遍历全部的节点，如果在字典中任意一个大于1，那么就可以通信
  * 这个可以实现，性能略有点差
  */
-
 ```
 
 ```javascript

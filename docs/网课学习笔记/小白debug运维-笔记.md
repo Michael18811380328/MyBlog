@@ -4,12 +4,28 @@
 
 [https://space.bilibili.com/302188068/lists?sid=4617929\&spm\_id\_from=333.788.0.0](https://space.bilibili.com/302188068/lists?sid=4617929\&spm_id_from=333.788.0.0 "https://space.bilibili.com/302188068/lists?sid=4617929\&spm_id_from=333.788.0.0")
 
+《小白debug运维》笔记总结
+
+这份笔记以通俗短视频内容为主，围绕服务器运维、网络基础和开发工具展开，主要包括：
+
+1\. Redis与服务架构：介绍 Redis 的缓存用途，以及主从复制、哨兵和集群模式，关注读写分离、故障监控、数据分片与扩展能力。
+
+2\. 服务器与游戏架构：梳理游戏服务从单机客户端，到客户端连接服务器，再到登录、网关、游戏、商城等服务拆分的演进；并比较区域服、房间服和个人世界等多人在线架构。
+
+3\. 网络基础知识：解释公网与私有 IP、192.168.x.x 地址、回环地址 127.0.0.1、localhost 和 0.0.0.0；介绍 Socket 的基本概念，以及 NAT、端口映射和内网穿透的工作思路。
+
+4\. 网络安全与内容分发：介绍 HTTPS 中证书、非对称加密和会话密钥的作用，以及 CDN 的节点调度、缓存、回源与预热机制。
+
+5\. 云服务与开发辅助工具：记录云计算、云服务器的基础用途，以及如何用 AI 辅助阅读项目、理解代码和进行代码审查；还涉及技术文档阅读、绘图工具等开发效率主题。
+
+整体上，笔记从缓存和服务器架构延伸到网络通信与安全，再补充云服务和开发工具，适合作为运维与网络基础知识的入门概览。
+
 ​
 
+​
 
 ### 00 redis 简介
 这个短视频生动有趣，概括性介绍了 Redis 和 相关架构的概念。
-
 
 ### 01 redis 是什么
 #### redis 是什么
@@ -30,7 +46,6 @@ Redis 是一个远程字典类型数据库，常用于缓存。
 
 [https://www.bilibili.com/video/BV1Rwthz8EP7/](https://www.bilibili.com/video/BV1Rwthz8EP7/ "https://www.bilibili.com/video/BV1Rwthz8EP7/")
 
-
 ### 02 redis 主从模式哨兵模式
 #### 主从模式
 
@@ -42,7 +57,6 @@ Redis 一个服务部署在一个机器上，如果多个机器中，需要部�
 
 [https://www.bilibili.com/video/BV1Rwthz8EP7?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224\&p=2\&spm\_id\_from=333.788.videopod.sections](https://www.bilibili.com/video/BV1Rwthz8EP7?vd_source=2d5bdee7ea59486ed4aa4a9b10020224\&p=2\&spm_id_from=333.788.videopod.sections "https://www.bilibili.com/video/BV1Rwthz8EP7?vd_source=2d5bdee7ea59486ed4aa4a9b10020224\&p=2\&spm_id_from=333.788.videopod.sections")
 
-
 ### 03 redis 集群模式
 #### redis 集群模式
 
@@ -51,7 +65,6 @@ Redis 一个服务部署在一个机器上，如果多个机器中，需要部�
 集群模式的可扩展性：当数据量继续增加，还需要增加 Redis 节点，这个就需要可扩展性的架构。需要增加一个中间层，初始化使用算法计算好切片的位置，进行存储等操作。最后的架构就是，Redis 是集群部署，每一个集群内部是主从分布架构，确保高性能，可扩展，高可用的架构。
 
 [https://www.bilibili.com/video/BV1Rwthz8EP7?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224\&spm\_id\_from=333.788.videopod.sections\&p=3](https://www.bilibili.com/video/BV1Rwthz8EP7?vd_source=2d5bdee7ea59486ed4aa4a9b10020224\&spm_id_from=333.788.videopod.sections\&p=3 "https://www.bilibili.com/video/BV1Rwthz8EP7?vd_source=2d5bdee7ea59486ed4aa4a9b10020224\&spm_id_from=333.788.videopod.sections\&p=3")
-
 
 ### 01 游戏服务器网络架构
 github: [https://github.com/xiaobaiTech](https://github.com/xiaobaiTech "https://github.com/xiaobaiTech")
@@ -106,7 +119,6 @@ github: [https://github.com/xiaobaiTech](https://github.com/xiaobaiTech "https:/
 
 * 4个人同时在线：进入对方的房间。
 
-
 ### 02 为什么IP都是192.168开头
 [https://www.bilibili.com/video/BV1HL41117tZ/?spm\_id\_from=333.1387.collection.video\_card.click\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1HL41117tZ/?spm_id_from=333.1387.collection.video_card.click\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1HL41117tZ/?spm_id_from=333.1387.collection.video_card.click\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -125,7 +137,6 @@ github: [https://github.com/xiaobaiTech](https://github.com/xiaobaiTech "https:/
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/2025-08/image-1755241429651.jpg)
 
 ​
-
 
 ### 03 断网能ping通127.0.0.1吗
 [https://www.bilibili.com/video/BV18x4y1c79T?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV18x4y1c79T?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV18x4y1c79T?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -151,7 +162,6 @@ localhost 实际上是域名，经过默认域名解析后，就是 127.0.0.1，
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/2025-08/image-1755242858081.jpg)
 
 ​
-
 
 ### 04 HTTPS 和秘钥
 [https://www.bilibili.com/video/BV1RT411272Y?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1RT411272Y?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1RT411272Y?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -202,7 +212,6 @@ HTTPS使用SSL/TLS协议来加密数据传输
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/2025-08/image-1755312762762.jpg)
 
-
 ### 05 cdn是什么
 [https://www.bilibili.com/video/BV1nY411m7Ap?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1nY411m7Ap?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1nY411m7Ap?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -224,17 +233,16 @@ CDN的使用场景和适用情况，强调了回源操作对性能的影响。
 
 如何避免服务器刚开始部署，全部请求都打到真实的 S3 上面？可以使用 CDN 的预热功能，服务正式上线前，先模拟访问一下，然后让 CDN 节点缓存资源，然后用户真实访问时，可以直接使用 CDN 上面缓存的资源。
 
-
 ### 06 socket 是什么
 [https://www.bilibili.com/video/BV12A411X7gY/?spm\_id\_from=333.1387.collection.video\_card.click\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV12A411X7gY/?spm_id_from=333.1387.collection.video_card.click\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV12A411X7gY/?spm_id_from=333.1387.collection.video_card.click\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
 > 注意：
 >
-> Socket 和 WebSocket 是网络通信中两个相关但不同的概念
+> 计算机网络中的 Socket 和 前端开发中的WebSocket 是两个相关但不同的概念
 >
 > Socket 是所有网络通信的基础工具；WebSocket 是基于 Socket 实现，专为 Web 实时通信优化
 >
-> 这里只介绍 socket
+> 这里介绍广义的 socket
 
 socket 实际上是一套用于连接的数字（**套接字**），它是操作系统内核空间，实现网络传输功能的结构的接口层（类似API）。
 
@@ -247,7 +255,6 @@ socket fd 是一个 INT 类型的数字句柄，可以被理解为一套用于�
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/2025-09/image-1757656883290.jpg)
 
 个人理解的 socket：进程如何进行联网发送信息？不能直接发送，需要通过操作系统的接口进行发送。这个接口就是 socket。在 Linux 中一切皆文件，所以 socket 也是一个文件。应用程序从上到下逐层通过接口打包，把数据包传递到操作系统底层，然后通过物理层发送出去。
-
 
 ### 07 内网穿透和NAT
 [https://www.bilibili.com/video/BV1ne411A7hP?spm\_id\_from=333.788.player.switch\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1ne411A7hP?spm_id_from=333.788.player.switch\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1ne411A7hP?spm_id_from=333.788.player.switch\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -282,7 +289,6 @@ NAT 设备：network address translation 网络地址转换设备
 
 ​
 
-
 ### 01 沉浸式翻译
 [https://www.bilibili.com/video/BV1pqwaeRE8Y/?spm\_id\_from=333.1387.collection.video\_card.click\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1pqwaeRE8Y/?spm_id_from=333.1387.collection.video_card.click\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1pqwaeRE8Y/?spm_id_from=333.1387.collection.video_card.click\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -300,7 +306,6 @@ NAT 设备：network address translation 网络地址转换设备
 
 普通翻译不花钱，AI 翻译需要付费
 
-
 ### 02 如何阅读技术文档
 [https://www.bilibili.com/video/BV1SjraY2ET6?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1SjraY2ET6?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1SjraY2ET6?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -315,7 +320,6 @@ NAT 设备：network address translation 网络地址转换设备
 作者推荐 Updf 这个软件，本地已经下载，免费版的 AI 使用有限，不过阅读没问题。本地可以新建一个 PDF 的文件夹，然后不断读书。
 
 ​
-
 
 ### 03 怎么判断面试结果
 [https://www.bilibili.com/video/BV1dR2UYpEBa?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1dR2UYpEBa?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1dR2UYpEBa?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -332,7 +336,6 @@ NAT 设备：network address translation 网络地址转换设备
 
 2、作者推荐字节的 MarsCode AI 辅助思路刷题（有一定带货的意思）
 
-
 ### 04 云服务一体化
 [https://www.bilibili.com/video/BV1R7bAeFEkZ?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1R7bAeFEkZ?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1R7bAeFEkZ?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -342,7 +345,6 @@ NAT 设备：network address translation 网络地址转换设备
 
 实际上，浏览器的书签就是一个一站式的平台，用好书签管理，就可以方便的进行不同平台的切换了。
 
-
 ### 05 用什么画图
 [https://www.bilibili.com/video/BV1wF4pe4ERa?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1wF4pe4ERa?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1wF4pe4ERa?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -350,8 +352,7 @@ NAT 设备：network address translation 网络地址转换设备
 
 图片可以展示代码的结构和逻辑，让老板和用户看到具体的结构，而不是代码细节
 
-绘图软件：**飞书、​亿图图示、​VSCOde drawIO 插件、​processON 流程图**
-
+绘图软件：飞书、​亿图图示、​VSCOde drawIO 插件、​processON 流程图
 
 ### 06 怎么用云服务器摸鱼
 [https://www.bilibili.com/video/BV1h8pwe6ERW?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1h8pwe6ERW?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1h8pwe6ERW?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -370,7 +371,6 @@ NAT 设备：network address translation 网络地址转换设备
 
 某些公司会监控 github Leetcode 等网站的访问，使用 VScode 做一层代理，就可以摸鱼的方式进行访问某些网站了。
 
-
 ### 07 如何用 AI 阅读项目
 [https://www.bilibili.com/video/BV1zr421M7Qm?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1zr421M7Qm?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1zr421M7Qm?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -384,14 +384,10 @@ NAT 设备：network address translation 网络地址转换设备
 
 ​
 
-
-### 08 爆改最抽象的宝可梦
+### 08 AI 开发小游戏
 [https://www.bilibili.com/video/BV1Fg4y1m7Dc?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1Fg4y1m7Dc?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1Fg4y1m7Dc?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
-这个内容比较水
-
-介绍阿里出品的**通义灵码**，用于游戏开发，游戏调试
-
+这一期内容比较水，介绍阿里出品的**通义灵码**，用于游戏开发和调试
 
 ### 09 云计算到底是什么
 云计算是什么？就是把传统服务器机房，改成云服务器实现
@@ -402,8 +398,7 @@ NAT 设备：network address translation 网络地址转换设备
 
 [https://dev.amazoncloud.cn/video/videoList?catagory\&col=646de6e699ab8c6709d15323](https://dev.amazoncloud.cn/video/videoList?catagory\&col=646de6e699ab8c6709d15323 "https://dev.amazoncloud.cn/video/videoList?catagory\&col=646de6e699ab8c6709d15323")
 
-
-### 10 用互联网黑话提需求
+### 10 AI 助手提需求
 [https://www.bilibili.com/video/BV1Xw411D7ws?spm\_id\_from=333.788.videopod.sections\&vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1Xw411D7ws?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1Xw411D7ws?spm_id_from=333.788.videopod.sections\&vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
 这个内容比较水
@@ -414,16 +409,11 @@ NAT 设备：network address translation 网络地址转换设备
 
 CodeWhisperer 经过数十亿行代码的训练，可以根据您的评论和现有代码实时生成从代码片段到全函数的代码建议。
 
-✔**** 为您量身定制的实时 AI 代码生成器
-
-✔**** 支持热门编程语言和 IDE
-
-✔****针对 AWS 服务的优质建议
-
-✔****内置安全扫描
-
+* 为您量身定制的实时 AI 代码生成器
+* 支持热门编程语言和 IDE
+* 针对 AWS 服务的优质建议
+* 内置安全扫描
 
 ### 系列4 硅基文明简史
 [https://space.bilibili.com/302188068/lists/7549462?type=season](https://space.bilibili.com/302188068/lists/7549462?type=season "https://space.bilibili.com/302188068/lists/7549462?type=season")
-
 

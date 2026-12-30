@@ -1,6 +1,6 @@
 ## 507-autopep8
 
-Black、YAPF和autopep8都是Python代码格式化工具，它们各自有着独特的设计理念和特点。
+Black、YAPF 和 autopep8 都是Python代码格式化工具，它们各自有着独特的设计理念和特点。
 
 以下是它们之间的一些比较：
 

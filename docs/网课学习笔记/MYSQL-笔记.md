@@ -2,40 +2,48 @@
 ### 1-01.MySQL课程介绍
 课程来源：[https://www.bilibili.com/video/BV1Kr4y1i7ru/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1Kr4y1i7ru/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1Kr4y1i7ru/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
-集成后文档比较大，加载图片可能服务器返回 503 错误，所以可以点击链接访问原始网页
+访问原始网页：<https://cloud.seatable.cn/dtable/external-links/621babd7e22b4ceb88ec/>
 
-<https://cloud.seatable.cn/dtable/external-links/621babd7e22b4ceb88ec/>
+#### MySQL核心技术框架
+
+一、数据库基础：数据库与关系模型；MySQL体系概览；数据库、数据表及字段的组织方式；SQL语法规范与分类。
+
+二、SQL基础操作：数据库和表结构管理（DDL）；数据增删改（DML）；数据查询（DQL）；用户与权限管理（DCL）；常用数据类型。
+
+三、查询与数据处理：基础查询、条件筛选、去重、聚合、分组、排序与分页；SQL执行顺序；字符串、数值、日期及逻辑函数。
+
+四、数据完整性与关系建模：非空、唯一、主键、外键、默认值和检查约束；一对一、一对多、多对多关系；内连接、外连接、自连接、联合查询与子查询。
+
+五、事务与并发控制：事务操作与ACID特性；并发事务问题；事务隔离级别。
+
+六、数据库内部机制：MySQL分层体系结构；存储引擎及其选择；索引与数据存储组织。
+
+七、性能与运维实践：SQL查询优化；锁与并发管理；日志、主从复制、读写分离及分库分表。
+
+​
+
+​
 
 Mysql 课程介绍：分成三大部分
 
 * 基础 SQL 语言（函数、约束、事务、多表查询）
-
 * 进阶部分（锁，跨表搜索，索引、优化，InnoDB）
-
 * 运维实践（日志、分布式数据库集群、分库分表、读写分离）
 
 全部知识点：
 
 * 事务？事务的四大特征？事务的隔离级别？
-
 * 内连接，左外连接？
-
 * 存储引擎？InnoDB 和 MyISAM？索引是什么数据结构
-
 * Mysql 执行计划？
-
 * 什么情况索引失效？
-
 * 回表查询？
-
 * MVCC
-
 * 主从复制，读写分离，分库分表
 
 其他参考资料：
 
 > <https://www.runoob.com/mysql/mysql-tutorial.html>
-
 
 ### 2-02. 基础-课程内容&数据库相关概念
 基础部分内容：
@@ -54,7 +62,6 @@ SQL：操作关系型数据库的语言
 
 
 
-
 ### 3-03. 基础-概述-MySQL安装及启动
 mysql 下载安装和启动
 
@@ -69,12 +76,10 @@ mysql 下载安装和启动
 
 
 
-
 ### 4-04. 基础-概述-数据模型
 mysql 数据库是关系型数据库
 
 关系型数据库：多张二维表，通过关联关系组成的数据库（主键和外键构成关联）
-
 
 
 
@@ -91,7 +96,6 @@ SQL 语句分类
 * DML：Manipulation 操作语句（增删改）
 * DQL：query 查询
 * DCL：control 控制权限（用户权限，访问权限）
-
 
 
 
@@ -117,7 +121,6 @@ drop database if exists hello;
 utf8：字符较少，不支持某些多字节表情和符号
 
 utf8mb4：字符较多，优先使用这个字符集
-
 
 
 
@@ -149,7 +152,6 @@ create table novel_user(
 注意：字段和数据类型之间没有冒号，最后一个字段后面没有逗号
 
 创建成功后，类似数据库，可以查看创建语句（也能看到评论）
-
 
 
 
@@ -230,7 +232,6 @@ create table employee (
 
 注意：字符串需要标明长度（10， 255）数值和时间已经有对应的格式，不需要标注长度。
 
-
 ### 9-09. 基础-SQL-DDL-表操作-修改&删除
 表操作
 
@@ -257,7 +258,6 @@ truncate table user;
 ```
 
 注意：删除表时，也会把全部的数据删除。
-
 
 
 
@@ -302,14 +302,12 @@ drop table user;
 
 
 
-
 ### 11-11. 基础-SQL-图形化界面工具DataGrip
 使用命令行工具可以进行sql的操作，但是不是很方便。
 
 所以可以使用图形化工具，进行点击的方式进行创建数据库，创建表，增加列增加记录等操作。
 
 不同的图形化界面工具的效果基本一样。
-
 
 
 
@@ -334,7 +332,6 @@ insert into user (id，name) values (1，'mike');
 
 3 字符串和日期对象，应该用引号。如果是用户自定义输入的语句，一定要进行转换，避免用户输入非法的 SQL语句执行sql注入（安全问题），这个在日常的开发中也之前遇过。
 
-
 ### 13-13. 基础-SQL-DML-更新和删除
 更新数据，修改语句可以加 where 条件也可以不加。
 
@@ -354,7 +351,6 @@ delete from user where id is null
 
 
 
-
 ### 14-14. 基础-SQL-DML小结
 增加数据，更新数据，删除数据的小结
 
@@ -366,7 +362,6 @@ delete from user where id is null
  delete from novel where id is 10;
 
 ```
-
 
 
 
@@ -400,7 +395,6 @@ select name, price from novel;
 select distinct email from novel;
 
 ```
-
 
 
 
@@ -444,7 +438,6 @@ select * from users where nickname like 'peter%' COLLATE utf8mb4_general_ci;
 
 
 
-
 ### 17-17. 基础-SQL-DQL-聚合函数
 聚合函数。将一列数据作为一个整体进行纵向计算。
 
@@ -479,7 +472,6 @@ select avg(salary) from employee;
 select sum(car_number) from employee;
 
 ```
-
 
 
 
@@ -533,7 +525,6 @@ select username, count(*) from comments group by username;
 
 
 
-
 ### 19-19. 基础-SQL-DQL-排序查询
 排序 order by
 
@@ -573,7 +564,6 @@ select * from users order by convert(nickname using gbk);
 
 
 
-
 ### 20-20. 基础-SQL-DQL-分页查询
 分页查询 limit
 
@@ -596,7 +586,6 @@ select * from comments limit 0, 20；
 select * from comments limit 20, 20；
 
 ```
-
 
 
 
@@ -632,7 +621,6 @@ select * from employee where gender = '男' and (age between 20 and 40) order by
 2、把基础 SQL 写出来
 
 3、然后一步步增加条件
-
 
 
 
@@ -677,7 +665,6 @@ select e.name, e.age from employee as e where e.age > 15 order by age asc;
 
 
 
-
 ### 23-23. 基础-SQL-DQL小结
 小结，SQL 书写顺序和主要用途
 
@@ -699,7 +686,6 @@ LIMIT
 
 
 ```
-
 
 
 
@@ -735,7 +721,6 @@ drop user 'mike'@'localhost';
 ```
 
 注意：主机名可以使用通配符，或者本机 localhost，或者网络上的某个主机
-
 
 
 
@@ -778,7 +763,6 @@ revoke all on novel.* from 'mike'@'主机名';
 
 
 
-
 ### 26-26. 基础-SQL-DCL小结
 DCL 分为
 
@@ -801,7 +785,6 @@ revoke all on novel.comments from 'julia'@'*';
 ```
 
 **DQL语法是基础的重点，务必全部掌握**
-
 
 
 
@@ -871,7 +854,6 @@ select trim(' Hello ');
 
 
 
-
 ### 28-28. 基础-函数-数值函数
 数值函数
 
@@ -903,7 +885,6 @@ select lpad(round(rand() * 100000, 0), 6, '0');
 ```
 
 ​
-
 
 ### 29-29. 基础-函数-日期函数
 日期函数
@@ -963,7 +944,6 @@ SET time_zone = 'Asia/Shanghai';
 
 参考：<https://blog.csdn.net/weixin_44816664/article/details/132766459>
 
-
 ### 30-30. 基础-函数-逻辑函数
 实际上是逻辑函数
 
@@ -1013,7 +993,6 @@ from employee;
 
 
 
-
 ### 31-31. 基础-函数-小结
 字符串函数
 
@@ -1055,7 +1034,6 @@ case...when...then...else...end
 
 
 
-
 ### 32-32. 基础-约束-概述
 约束的概念
 
@@ -1078,7 +1056,6 @@ case...when...then...else...end
 * 检查约束 CHECK
 
 约束作用于具体字段，在创建或者修改表时，增加约束
-
 
 ### 33-33. 基础-约束-演示
 常用约束条件演示
@@ -1119,7 +1096,6 @@ INSERT INTO user(username, age, status, gender) values ('Tony', -20, '1', '1');
 ```
 
 如果图形化界面，通常有对应的 GUI 可以勾选并设置字段的约束条件
-
 
 ### 34-34. 基础-约束-外键约束
 外键约束
@@ -1175,7 +1151,6 @@ alter table emp drop foreign key emp_dept_foreign_key;
 
 ​
 
-
 ### 35-35. 基础-约束-外键删除更新行为
 设置两个表外键约束后，如果涉及到父表的删除和更新行为，那么有三种规则可以选择
 
@@ -1197,7 +1172,6 @@ alter table 子表名 add constraint 外键名称 foreign key （子表中的外
 
 
 
-
 ### 36-36. 基础-约束-小结
 约束条件
 
@@ -1207,7 +1181,6 @@ alter table 子表名 add constraint 外键名称 foreign key （子表中的外
 * 外键约束 foreign key 
 * 默认约束 default
 * 检查约束 check
-
 
 
 
@@ -1317,7 +1290,6 @@ create table user_detail(
 
 ​
 
-
 ### 38-38. 基础-多表查询-概述
 多表查询概述
 
@@ -1354,7 +1326,6 @@ select * from table1, table2 where table1.dept_id = dtable2.id;
 
 
 
-
 ### 39-39. 基础-多表查询-内连接
 内连接，表示两个数据库表的交集，两种语法
 
@@ -1386,7 +1357,6 @@ select e.name, d.name from emp e inner join dept d on e.dept_id = d.id;
 
 
 
-
 ### 40-40. 基础-多表查询-外连接
 外连接：两个表的交集 + 一个表的全部信息
 
@@ -1413,7 +1383,6 @@ select d.*, e.* from department as d left join employee as e on e.dept_id = d.id
 ```
 
 ​
-
 
 ### 41-41. 基础-多表查询-自连接
 自连接：一个表的连接关系。
@@ -1444,7 +1413,6 @@ select a.name '员工', b.name '领导' from emp a left join emp b on a.manager_
 
 
 
-
 ### 42-42. 基础-多表查询-联合查询 union
 联合查询：就是把两个 SQL 语句查询两个表（并列查询关系），如果结果的列一样(列数一样，字段类型一样)，直接合并到一起。
 
@@ -1470,7 +1438,6 @@ select * from employee2 where age > 40;
 
 
 
-
 ### 43-43. 基础-多表查询-子查询介绍
 子查询：一个 select 语句嵌套另一个 select 语句，嵌套查询
 
@@ -1482,7 +1449,6 @@ select * from employee2 where age > 40;
 * 多行：行子查询
 * 多列：列子查询
 * 多行多列：表子查询
-
 
 
 
@@ -1501,7 +1467,6 @@ select * from emp where dept = (select id from dept where name = '销售部');
 select * from emp where entry_date > (select entry_date from emp where name = 'Mike');
 
 ```
-
 
 
 
@@ -1540,7 +1505,6 @@ select * from emp where salary > any (select salary from emp where dept_id = (se
 
 
 
-
 ### 46-46. 基础-多表查询-行子查询
 行子查询：
 
@@ -1568,7 +1532,6 @@ select * from emp where (salary, managerid) = (select salary, managerid from emp
 
 
 
-
 ### 47-47. 基础-多表查询-表子查询
 表子查询，在行子查询的基础上，增加多行即可，变成 in
 
@@ -1592,7 +1555,6 @@ select * from emp where entrydate > '2022';
 select * from (select * from emp where entrydate > '2022') AS e left join dept AS d ON e.dept_id = d.id;
 
 ```
-
 
 
 
@@ -1687,7 +1649,6 @@ select e.*, s.level from emp e, salgrade s where e.salary > s.losal and e.salary
 select e.*, s.level from emp e, salgrade s where e.salary between e.salary and s.hisal;
 
 ```
-
 
 
 
@@ -1803,7 +1764,6 @@ select s.name, c.name from student s, course c, student_course sc where s.id = s
 
 
 
-
 ### 50-50. 基础-多表查询-小结
 #### 多表关系
 
@@ -1824,7 +1784,6 @@ select s.name, c.name from student s, course c, student_course sc where s.id = s
 3、自连接：select \* from table1 as a, table1 as b where ...
 
 4、子查询：select 多层嵌套。根据查询结果分成：标量子查询、列子查询、行子查询、表子查询
-
 
 
 
@@ -1856,7 +1815,6 @@ MySQL 事务主要用于处理操作量大，复杂度高的数据。事务是�
 案例：两个人银行卡转账，第一个人账户减少，第二个人账户增加，这是一个事务
 
 默认 mysql 是自动提交事务（执行一个 DML 语句，mysql 会立即隐式提交事务）
-
 
 
 
@@ -1919,7 +1877,6 @@ rollback﻿;
 
 
 
-
 ### 53-53. 基础-事务-四大特性ACID
 事务是必须满足4个条件（ACID）：
 
@@ -1933,7 +1890,6 @@ rollback﻿;
 
 
 
-
 ### 54-54. 基础-事务-并发事务问题
 事务并发，可能造成3个问题，所以使用事务隔离级别避免这三个问题
 
@@ -1944,7 +1900,6 @@ rollback﻿;
 * 幻读：A事务查询行不存在，B事务插入了一行，A事务继续插入行报错，A事务查询航但是不存在，出现行的幻读。
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1703988216105.png)
-
 
 
 
@@ -1967,7 +1922,6 @@ set [session|global] transaction isolation level [repeatable read] 上面四选�
 默认 mysql 的事件隔离级别不需要修改 
 
 事务隔离级别越高，安全性越好，性能越低。安全性最好的性能最差；安全性不太好的性能好。
-
 
 
 
@@ -2000,7 +1954,6 @@ rollback 回滚事务
 
 
 
-
 ### 57-57. 基础篇总结
 基础篇知识框架
 
@@ -2020,7 +1973,6 @@ SQL 语法（DCL，DQL，DML）
 
 要求：掌握基本 SQL 概念，可以使用基本的增删改查语句。（不考虑性能问题）
 
-
 ### 58-01. 进阶-课程介绍
 mysql 进阶篇的主要内容
 
@@ -2030,7 +1982,6 @@ mysql 进阶篇的主要内容
 * 视图、存储过程、触发器
 * 锁
 * mysql 管理
-
 
 
 
@@ -2055,7 +2006,6 @@ MYSQL 服务器内部体系结构，分成四层：
 
 
 
-
 ### 60-03. 进阶-存储引擎-简介
 引擎：mysql 存储数据、建立索引、查询更新数据的底层实现方式。存储引擎基于表结构，也称为表类型。一个数据库中不同表可以选择不同的存储引擎。
 
@@ -2076,7 +2026,6 @@ show engines;
 
 其他的引擎：MyISAM Memory
 
-
 ### 61-04. 进阶-存储引擎-InnoDB介绍
 存储引擎的特点
 
@@ -2094,7 +2043,6 @@ InnoDB 逻辑存储结构：TableSpace Segment Extent(每一个1M) Page（每一
 
 
 
-
 ### 62-05. 进阶-存储引擎-MyISAM和Memory
 本节介绍另外两个存储引擎：MyISAM Memory
 
@@ -2107,7 +2055,6 @@ InnoDB 逻辑存储结构：TableSpace Segment Extent(每一个1M) Page（每一
 在内存中存放，只能存放临时数据和缓存，默认是哈希索引，只有 sdi 文件，存储表的结构
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1704201477556.png)
-
 
 
 
@@ -2128,7 +2075,6 @@ MYSQL 这里学三种存储引擎。
 
 
 
-
 ### 64-07. 进阶-存储引擎-小结
 存储引擎小结：
 
@@ -2145,7 +2091,6 @@ craete table emp() engine=INNODB;
 3、innodb 相对于 MyIsam 的优点：支持外键、支持事务、支持行级锁
 
 4、存储引擎使用：innodb 对于数据和事务要求较高的核心业务，其他的引擎用于日志等非核心业务（实际使用其他数据库完成）
-
 
 ### 66-09. 进阶-索引-概述
 参考链接：<https://www.runoob.com/mysql/mysql-index.html>
@@ -2171,5 +2116,4 @@ CREATE INDEX idx_name ON students (name);
 索引实际是一个表，建立索引页需要一定时间。索引表自身也会占用一些空间，所以索引不是越多越好。
 
 当原始表中增删改一些数据，对应索引表也需要更改数据（使查询加快，但是增删改变慢）。
-
 

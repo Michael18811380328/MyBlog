@@ -6,14 +6,15 @@
 
 ##### 01 数据库选择
 
-python 内置了 sqlite 所以默认 django 也使用 sqlite 进行演示，这样不需要考虑复杂的情况。实际项目中建议使用 mysql 等大型数据库。
+python 内置了 sqlite 所以默认 django 也使用 sqlite 进行演示，这样不需要考虑复杂的情况。
+
+实际项目中建议使用 mysql 等大型数据库。
 
 ##### 02 项目设置
 
 mysite/settings.py 包含设置部分
 
 * 设置 TIME\_ZONE 时区信息
-
 * INSTALLED\_APPS 设置项。这里包括了会在你项目中启用的所有 Django 应用。应用能在多个项目中使用，你也可以打包并且发布应用，让别人使用它们。内置应用如下：
 
 ```text

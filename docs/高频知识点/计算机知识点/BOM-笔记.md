@@ -1,6 +1,6 @@
 # BOM笔记 
 
- 2026-8-17
+ 2026-12-30
 
  原始笔记链接：https://cloud.seatable.cn/dtable/external-links/59b453a8639945478de2/
 
@@ -24,19 +24,18 @@
 
 减少 dom 操作，获取 dom 尺寸，改变 dom 尺寸的方法。
 
-具体的是 width、height，offsetTop、scrollTop、clientTop 
+具体的是 width、height，offsetTop、scrollTop、clientTop
 
 getComputedStyle: 获取指定元素的 CSS 样式 <https://www.runoob.com/jsref/jsref-getcomputedstyle.html> 这个方法有两个参数 getComputedStyle(dom, 伪类)
 
-和 dom.style 的区别：<https://www.runoob.com/w3cnote/window-getcomputedstyle-method.html> 
+和 dom.style 的区别：<https://www.runoob.com/w3cnote/window-getcomputedstyle-method.html>
 
 ```javascript
 let styleObj = window.getComputerStyle(dom) 
 // 返回值是驼峰变量 { width, backgroundColor, cssFloat } 因为 float 是 JS 保留字，所以改了
-
 ```
 
-getBoundingClientRect: 返回元素相对视口的大小和位置 <https://developer.mozilla.org/zh-CN/docs/Web/API/Element/getBoundingClientRect> 
+getBoundingClientRect: 返回元素相对视口的大小和位置 <https://developer.mozilla.org/zh-CN/docs/Web/API/Element/getBoundingClientRect>
 
 ```javascript
 let rect = getBoundingClientRect();
@@ -54,11 +53,9 @@ left : 146
 
 css如何优化？减少不必要的层级，减少通配符，使用硬件加速（GPU加速）详见这篇博客
 
-<https://zhuanlan.zhihu.com/p/404656386?utm_medium=social&utm_oi=27091277971456>  
+<https://zhuanlan.zhihu.com/p/404656386?utm_medium=social&utm_oi=27091277971456>
 
 减少 dom 操作次数，可以改成批量操作 dom 放入 fragment，最后操作整个 fragment
-
-
 
    
 ## 0028 Cookie 和 token session 的区别
@@ -598,7 +595,7 @@ export default class App extends Component {
 
 如果不能使用，可以断开连接，重新开启手机的开发者 USB 调试模式。
 
-其他方法参考：[https://michael18811380328.github.io/frontend/site/javascript/%E6%89%8B%E6%9C%BAweb%E5%89%8D%E7%AB%AF%E8%B0%83%E8%AF%95%E9%A1%B5%E9%9D%A2%E7%9A%84%E5%87%A0%E7%A7%8D%E6%96%B9%E5%BC%8F/](https://michael18811380328.github.io/frontend/site/javascript/%E6%89%8B%E6%9C%BAweb%E5%89%8D%E7%AB%AF%E8%B0%83%E8%AF%95%E9%A1%B5%E9%9D%A2%E7%9A%84%E5%87%A0%E7%A7%8D%E6%96%B9%E5%BC%8F/ "https://michael18811380328.github.io/frontend/site/javascript/%E6%89%8B%E6%9C%BAweb%E5%89%8D%E7%AB%AF%E8%B0%83%E8%AF%95%E9%A1%B5%E9%9D%A2%E7%9A%84%E5%87%A0%E7%A7%8D%E6%96%B9%E5%BC%8F/")
+其他方法参考：
 
 [https://github.com/jieyou/remote\_inspect\_web\_on\_real\_device](https://github.com/jieyou/remote_inspect_web_on_real_device "https://github.com/jieyou/remote_inspect_web_on_real_device")
 

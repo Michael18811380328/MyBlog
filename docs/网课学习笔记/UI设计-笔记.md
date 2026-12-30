@@ -1,8 +1,6 @@
 # UI设计
 ### 00 介绍 托尼三三-设计公开课
-提示：文档比较大，一次性加载大量图片，可能服务器返回 503 错误，可以点击链接访问原始笔记网页：<https://cloud.seatable.cn/dtable/external-links/621babd7e22b4ceb88ec/>
-
-**设计问题一定有底层逻辑可以去解决**
+设计问题一定有底层逻辑可以去解决
 
 及时设计推荐的一个 UI 设计课程
 
@@ -12,8 +10,23 @@ UP: [托尼三三](https://space.bilibili.com/2142408)
 
 哔哩哔哩 课程链接：<https://www.bilibili.com/video/BV1uw411S77u/?spm_id_from=333.788&vd_source=2d5bdee7ea59486ed4aa4a9b10020224>
 
-​
+#### UI设计笔记的主要架构
 
+1\. 设计问题分析与创意构思：围绕素材单一、原图杂乱、重点不突出、画面平淡或内容过空等常见问题，整理对应的构图和视觉处理思路。
+
+2\. 视觉层次与画面表现：通过大小对比、色块、分割线、叠层、模糊、几何形状、背景细节等手法，建立视觉重点、空间层次和画面节奏。
+
+3\. 色彩与渐变设计：介绍主题色选择、色彩情绪、色环搭配、明度与饱和度，以及不同类型的渐变应用，形成整体协调的配色方案。
+
+4\. 排版与设计原则：涉及文字、颜色、排版、装饰等基本设计元素，以及对齐、亲密、重复、对比等原则，强调先明确设计重点，再组织页面信息。
+
+5\. 专项设计场景：包括群像、插画、卡通主题、作品集封面、节日设计等特定类型的视觉设计方法。
+
+6\. 素材处理与设计交付：针对素材质量不佳的问题进行优化，并介绍样机展示、真机测试和设计效果呈现等环节。
+
+7\. AI与设计工具应用：记录AI生成设计稿、辅助创意和提高效率的方式，同时整理设计资源网站与实用工具。
+
+整体上，文档按照分析设计问题—选择视觉策略—处理色彩与排版—完成专项设计—优化素材并展示成果展开，侧重可直接应用的视觉设计技巧。
 
 ### 01 单一素材
 排版技巧｜只有1个素材，怎么做设计？
@@ -25,7 +38,6 @@ UP: [托尼三三](https://space.bilibili.com/2142408)
 思路2：如果产品很单调，那么尝试把主要的卖点显示到界面中央，这样可以突出产品本身的外形，以及产品的特点。
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1727603610033.jpg)
-
 
 ### 02 原图杂乱
 链接：<https://www.bilibili.com/video/BV1Qz4y1T7V5/?spm_id_from=333.788&vd_source=2d5bdee7ea59486ed4aa4a9b10020224>
@@ -48,7 +60,6 @@ UP: [托尼三三](https://space.bilibili.com/2142408)
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1727603274985.jpg)
 
-
 ### 03 设计稿没有重点
 如果客户的图片没有重点，或者重点比较多，主次不均衡，怎么处理？
 
@@ -69,7 +80,6 @@ UP: [托尼三三](https://space.bilibili.com/2142408)
 如果背景杂乱，可以使用2中的纯色，也可以使用3中的渐变色或者模糊进行处理，突出文字和视觉效果
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1709449921271.png)
-
 
 
 
@@ -98,7 +108,6 @@ UP: [托尼三三](https://space.bilibili.com/2142408)
 
 
 
-
 ### 05 设计感到疲惫和创意枯竭？AI 优化
 现在 APP 和各种网页的经典设计布局，已经基本成型，很多产品有了固定的 UI 交互。
 
@@ -113,7 +122,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 对于本职岗位，AI 工具的使用，可以简化初始的开发过程，不需要考虑细枝末节等问题。
 
 目前及时设计使用了 AI 快速生成设计稿，这个对于自己很有帮助。
-
 
 
 
@@ -137,7 +145,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 样机 mockup
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1709965293330.png)
-
 
 
 
@@ -172,7 +179,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 <img src="https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1727603339814.jpg" alt="" title="" width="602" height="319" />
 
-
 ### 08 AI 推进了设计行业发展
 目前 AI 技术 GPT 生成文本，midjourney 生成图片，sora 生成视频，得到很多的关注，使用很多。通过关键词或者自然语言描述就能生成结果。
 
@@ -181,7 +187,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 1、AI 能取代设计师吗？目前不会取代设计师，可以提高设计师的效率，辅助设计师（类似 PS 工具不会取代设计师，让设计门槛更低了）技术发展让入门门槛更低，会取代初级设计师（只会使用工具的设计师）。很多场景复杂性高，或者频繁改版比较高，所以也需要一定的人工改图等。
 
 2、AI 能提高效率吗？可以提高效率，根据客户需求，生成大量概念稿。然后根据实际需求进行微调，还需要人来处理。AI 可以完成 90% 的工作，剩余 10% 的工作还需要人工处理。
-
 
 
 
@@ -210,7 +215,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 
 
-
 ### 10 如何用200%的效率完成一个作品集封面
 如果需要做一个作品集（个人简历中展示）那么不一定要多么花哨的效果，主要提现内容。
 
@@ -219,7 +223,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 或者一个网站入口放各种demo，另一个页面以 iframe 的形式插入这部分 demo，就是自己实时的作品集。
 
 <img width="611" src="https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1710330740122.png" />
-
 
 
 
@@ -233,7 +236,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 <img width="518" src="https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1710331051930.png" />
 
 <img width="524" src="https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1710331080371.png" />
-
 
 
 
@@ -310,7 +312,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 
 
-
 ### 13 人再多也不怕！群像设计别再害怕
 群像设计：设计稿的主题是多个人，每个人还有特定的标题（例如电影的海报，有多个主演和特点，形态肤色颜色不同，比较难以处理）
 
@@ -350,7 +351,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 
 
-
 ### 14 设计总是很空，如何快速解决
 如果设计界面内容比较少，如何达到很充实，但是不乱的效果？
 
@@ -380,7 +380,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 
 
-
 ### 15 震惊！模糊的设计也可以这么好看的吗
 模糊的三个作用：
 
@@ -406,7 +405,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 
 
-
 ### 16 客户觉得我的设计不够酷炫？
 5个网站链接都在这，可以做出炫酷的效果
 1\. blobmixer：https\://blobmixer.14islands.com/
@@ -414,7 +412,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 3\. Stars-Emmision：https\://wangyasai.github.io/Stars-Emmision/
 4\. Silk：http\://weavesilk.com/
 5\. gradienta：https\://gradienta.io/shattered-feelings/
-
 
 
 
@@ -438,7 +435,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1710811078969.jpg)
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1710811087320.jpg)
-
 
 ### 18 喂喂，不是拥有了色卡就会配色的啊
 如何选择颜色？选择合适的主题色（颜色情绪）
@@ -467,7 +463,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1710811981933.jpg)
 
-
 ### 19 可能是你第一次知道，可爱风素材还能这么设计
 设计卡通主题的设计稿，主要有两种类型。这个实际使用场景比较少，需要较多手绘和配图技巧。
 
@@ -478,7 +473,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1727603390407.jpg)
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1727603398215.jpg)
-
 
 ### 20 过了20岁，就不能设计的像个小孩子了
 成熟的设计 不等于 复杂的设计（例如苹果和无印良品的设计，很简洁，给人感觉很好）
@@ -493,7 +487,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1710853017448.png)
 
-
 ### 21 我想，这一定是你正在找的排版知识
 设计稿的基本要素：文字、颜色、排版、装饰
 
@@ -503,12 +496,10 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1710853725211.png)
 
-
 ### 22 你为啥总是害怕插画风
 及时设计上有很多插画的模板和样品，可以拿过来直接使用，或者改一下主题色就行
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711202098943.png)
-
 
 ### 23 分享一些宝藏网站给你
 对话框生成器
@@ -522,7 +513,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711202921078.png)
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711202927927.png)
-
 
 ### 24 七分靠设计 三分靠样机
 常见样机的三种形式
@@ -539,7 +529,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711207561828.png)
 
-
 ### 25 拯救单身狗
 情人节风格的几种效果
 
@@ -553,7 +542,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711207799575.png)
 
-
 ### 26 万万没想到，2023年我也有属于自己的红包封面啦
 介绍了微信红包制作-上传等的过程
 
@@ -563,14 +551,12 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711206059400.png)
 
-
 ### 27 设计教程｜设计遇到废图怎么办？一根线来解决
 使用 JS 的曲线工具，可以调整明度和暗度
 
 这样就使得边界对比更清晰
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711206236797.png)
-
 
 ### 28 设计心得 | 遇到垃圾素材别害怕，三步快速升级
 如果客户给的原图不好，有清晰度，尺寸的问题，也不方便抠图，可以使用下面的网站进行优化处理
@@ -586,7 +572,6 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711206651089.png)
 
 
-
 ### 29 设计师过稿神器！5个宝藏样机网站
 主要介绍几个样机方案
 
@@ -597,5 +582,4 @@ AI 的发展，势必会取代很多低端程序员，低端 UI 设计师，低�
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711207135251.png)
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1711207141623.png)
-
 

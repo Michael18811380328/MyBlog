@@ -871,7 +871,7 @@ IE实现了与DOM中类似的两个方法：attachEvent() 与detachEvent() 只�
 
 [https://www.bilibili.com/video/BV1p541177F4/](https://www.bilibili.com/video/BV1p541177F4/ "https://www.bilibili.com/video/BV1p541177F4/")
 
-但是这个人不擅长讲课，念文字，犯困意义不大
+但是这个人不擅长讲课，念文字，犯困意义不大。
 
 因为这个人估计是为了和出版社合作，完成任务一样，做的视频，并不是为了更多人观看，所以视频没有亮点。相对其他视频作者，大部分都是为了更多阅读量，所以这个看起来很卡。
 
@@ -1292,9 +1292,9 @@ Selectors API Level 1 的核心是两个方法: querySelector ()和 querySelecto
 
 Selectors API Level 2 规范在 Element 类型上新增了更多方法，比如 matches() 、find() 和findAll()。不过，目前还没有浏览器实现或宣称实现 find()和 findAll()。
 
-#### 15.1.1   SuerySelector ()
+querySelector ()方法接收 CSS 选择符参数，返回匹配该模式的第一个后代元素，如果没有匹配项则返回 null。
 
-querySelector ()方法接收 CSS 选择符参数，返回匹配该模式的第一个后代元素，如果没有匹配项则返回 null。下面是一些例子:
+下面是一些例子:
 
 ```javascript
 // 取得<body>元素

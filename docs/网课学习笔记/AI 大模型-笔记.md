@@ -225,7 +225,6 @@ if prompt := st.chat_input():
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/auto-upload/image-1709021517069.png)
 
-
 ### Prompt Engineer + LangChain
 ### Prompt Engineer 提示词工程
 
@@ -440,7 +439,6 @@ trainer.train()
 
 ​
 
-
 ### 大模型
 大模型 Large-scale Model / Large Model
 
@@ -450,16 +448,36 @@ AI 大模型的价值：已经在艺术创作（文字，图片）获得很多�
 
 提示词：Prompt，如何向大模型提问题，或者做出引导，让大模型更好的使用。
 
-
 ### 使用说明
-集成后文档比较大，加载图片可能服务器返回 503 错误，所以可以点击链接，访问原始网页
+#### AI大模型笔记的主要结构
 
-<https://cloud.seatable.cn/dtable/external-links/621babd7e22b4ceb88ec/>
+一、大模型与AI基础认知：介绍大模型、GPT及其基本工作方式，梳理人工智能、机器学习、深度学习、自然语言处理和计算机视觉等概念，并讨论模型的能力边界、概率生成特征与常见不足。
+
+二、大模型技术原理：围绕神经网络训练、词向量与Embedding、Token、向量空间模型、Transformer、GPT架构、自注意力机制等内容，建立从文本表示到模型生成的基础认知。
+
+三、大模型应用开发：介绍通过API接入模型、构造Prompt、管理多轮对话和调用外部工具等应用方法，并涉及Assistant、LangChain等框架及其输入输出、数据连接、记忆等模块。
+
+四、知识增强与模型定制：整理RAG、向量数据库、Embedding和微调等技术路线，说明如何结合外部知识库或特定数据，让模型适应专门领域和业务需求。
+
+五、Agent与智能应用：介绍ReAct、函数调用和Agent的基本思路，涉及规划、记忆、工具使用、反思等组成，以及聊天机器人、多平台助手和自动化任务等应用形态。
+
+六、AI辅助编程与工程实践：涵盖Prompt设计、Skills、Vibe Coding、依赖库约束、项目拆解、代码生成、测试验证和持续改进，强调将AI融入规范化开发流程。
+
+七、产品场景与行业影响：归纳AI在办公、搜索、客服、内容创作、图片识别、软件开发等场景的应用，并讨论不同规模团队的使用方式、模型选型及对职业和工作流程的影响。
+
+整体上，笔记由基础概念与技术原理逐步扩展到应用开发、工程实践和产业场景，形成从认识大模型到将其集成进实际产品的学习脉络。
+
+目前外链功能取消了，这个文档内部使用
 
 ​
 
 ​
 
+​
+
+​
+
+​
 
 ### AI 写代码
 主要功能：
@@ -475,7 +493,6 @@ AI 大模型的价值：已经在艺术创作（文字，图片）获得很多�
 5、排查问题
 
 ​
-
 
 ### 项目中应用 AI 的场景
 项目背景：我们的产品功能是：智能化表格管理、文件管理，工单管理。
@@ -512,7 +529,6 @@ AI 大模型的价值：已经在艺术创作（文字，图片）获得很多�
 
 使用 OpenCode 进行项目规划，使用 Trea AI 进行代码分析等。
 
-
 ### 不同人数团队如何使用 AI
 ##### AI+个人开发者
 
@@ -532,7 +548,6 @@ AI场景落地应用与引擎编排流程，通过飞书文档、Imagic AI、猿
 
 ​
 
-
 ### AI 的优缺点
 > 视频记录于2023年
 >
@@ -551,7 +566,6 @@ AI 就类似互联网，是把双刃剑，可以让强者更强，让弱者更�
 目前 AI 主要可以取代的职业：初级的脑力劳动者（初级程序员，翻译，会计，小说网文，PPT word 制作，漫画和短视频制作），部分体力劳动者（自动驾驶取代司机）。
 
 目前 AI 无法取代的职业：体力劳动者（运动员，建筑工人，需要身体素质和成本），高级的脑力劳动者（外科医生，常年经验）。
-
 
 ### 大模型在产品中的应用
 #### 大模型+办公场景
@@ -577,7 +591,6 @@ AI 就类似互联网，是把双刃剑，可以让强者更强，让弱者更�
 总结：大模型重塑我们的开发工具，重塑软件开发的工作方式和流程。
 
 ​
-
 
 ### 不同大模型的区别
 一个公司或者组织，发布 AI 模型（有不同的版本），适应于不同场景（通用AI，代码编辑，图片制作，逻辑推理等场景）。
@@ -753,7 +766,6 @@ Anthropic AI的Claude 3系列包含Claude 3 Haiku、Claude 3 Sonnet和Claude 3 O
 
 * kimi Chat：长文本上下文能力国内一流，适合办公族、文字工作者和研究者。2025年1月20日发布的K1.5多模态思考模型，性能对标OpenAI o1满血版，可解决复杂数学问题、编程调试、多模态数据分析等深度推理任务，产品界面简约，有聊天框常用语、Kimi +智能体等实用功能。
 
-
 ### 大模型是什么
 大模型：指大语言模型（LLM），就是很多参数的神经网络处理器。
 
@@ -766,7 +778,6 @@ Anthropic AI的Claude 3系列包含Claude 3 Haiku、Claude 3 Sonnet和Claude 3 O
 大：我们常听到哪个公司训练了一个大模型具备600亿参数，或者千亿的参数，这个就是所谓的大，指代的是参数量上亿级别，而这些参数就是存储知识和信息的变量，参数越多，记住的知识越多，输出结果更准确。
 
 大模型特征：不稳定（答案不完全对，并不是到数据库中找到对应的答案）；不全面（保密训练集的内容不能获取）
-
 
 ### 向量空间模型
 **向量空间模型 (Vector Space Model, VSM)​** 是信息检索与自然语言处理中最经典的**文本数学化表示模型。​**
@@ -811,7 +822,6 @@ VSM 是**NLP 的基石**，虽被 Word2Vec、BERT 等深度学习模型超越（
 
 * **自然语言处理**：作为文本特征提取的基础方法。
 
-
 ### 训练大模型
 需求: 我的某些需求，公开的模型不能免费完成，或者政策法律限制不能完成，需要训练自己的模型
 
@@ -832,7 +842,6 @@ VSM 是**NLP 的基石**，虽被 Word2Vec、BERT 等深度学习模型超越（
 总结：
 
 **不管是公司还是个人，主要调用其他大公司的 API，类似云服务器一样，而不是自己搭建大模型，还需要额外的维护费用。​**
-
 
 ### Data Warehouse 数据仓库
 数据仓库（Data Warehouse）是一种用于存储和管理数据的系统，旨在支持商业智能（Business Intelligence）和数据分析。它是一个中央存储库，收集来自各种来源的数据，经过清理、转换和整合后，提供给用户进行查询、分析和报告。
@@ -878,7 +887,6 @@ VSM 是**NLP 的基石**，虽被 Word2Vec、BERT 等深度学习模型超越（
 ​
 
 总之，数据仓库是一种用于存储和管理数据的系统，旨在支持商业智能和数据分析。
-
 
 ### 大模型基本术语和概念
 本文介绍了 LLM 的基本概念，通俗易懂
@@ -1045,7 +1053,6 @@ Transformer架构：
 
 ​
 
-
 ### metadata 元数据
 元数据（Metadata）是描述数据的数据。
 
@@ -1111,7 +1118,6 @@ Transformer架构：
 
 总之，元数据是描述数据的数据，提供了关于数据的背景信息，帮助用户理解数据的含义、结构和关系。
 
-
 ### AI 智能程度划分
 弱人工智能：也叫狭义人工智能，它专注于特定的、相对狭窄的任务领域，并且在这些任务上表现出智能行为，比如语音助手只能处理语音交互相关任务、图像识别软件专门进行图像识别等，它们无法像人类一样灵活地应对各种不同类型的任务，智能范围局限在设定好的**特定领域**。目前大部分市场的AI助手是弱人工智能。
 
@@ -1120,7 +1126,6 @@ Transformer架构：
 超人工智能：这是一种设想中的人工智能阶段，其智能程度远远超过人类，能够在几乎所有领域都展现出远超人类的能力，不过这更多存在于科幻想象中，距离现实还非常遥远。
 
 ​
-
 
 ### AI 技术角度怎么划分
 #### 机器学习：
@@ -1173,7 +1178,6 @@ Transformer架构：
 
 ​
 
-
 ### AI 应用上怎么划分
 #### 移动端前端应用：
 
@@ -1193,7 +1197,6 @@ Transformer架构：
 
 * 智能文件管理：在桌面操作系统的文件管理前端界面，AI可以根据文件的类型、内容、创建时间等多维度信息进行分类整理，还能通过对用户使用文件习惯的分析，预测用户可能需要查找的文件，将其在前端界面突出显示或者提供快捷访问方式，提高文件管理的便捷性和效率。
 
-
 ### AI 概率模型
 AI 给出的答案，是推理的答案，是一个概率结果，不是准确的计算或者搜索结果。
 
@@ -1207,18 +1210,15 @@ AI 给出的答案，是推理的答案，是一个概率结果，不是准确�
 
 * 对于特定的问题：国内使用国内的 AI，国外使用国外的 AI，各取所长
 
-
 ### AIGC
 AIGC: 内容生成式人工智能，包括AI 图像，文本，音频，视频，对话
 
 ​
 
-
 ### 大模型的不足
 第一个不足就是幻觉，不稳定（创造性）。因为大模型是概率模型，只是预测回答。所以回答并非百分百正确，哪怕是模型不知道的问题，比如某个企业内部的信息，并没有投喂给他，它也会按照概率去编造一个信息出来。所以大模型的答案不能百分百全信，但是这也算是大模型的一个优势所在，因此对于创造性的任务，大模型就很擅长，比如写小说。
 
 第二个不足知识欠缺。众所周知，chatgpt的数据截止2021年9月。那在这之后的信息它无从知晓。所以预训练模型所掌握的知识就只能停留在某一刻为止。同样的，一些非公开数据，比如企业内部数据，应用内数据等，也是无法被gpt所知晓的。
-
 
 ### Transformer 架构
 大语言模型是基于 Transformer 架构，它是一种神经网络架构，是一个专门用于自然语言处理的编码-解码器架构，也是目前最核心的**深度学习模型类型**。
@@ -1243,7 +1243,6 @@ The animal didn’t cross the street because it was too tired
 
 如果想要大模型学习到足够多的世界知识，就需要大量的数据训练，从而才能足够全能且回答的足够准确
 
-
 ### 思维链
 任何数学问题也只不过是类似人类的快思考，直接记答案。
 
@@ -1255,7 +1254,6 @@ The animal didn’t cross the street because it was too tired
 
 ​
 
-
 ### token 上限是什么
 在chatgpt 里面 prompts 有效，但是一旦对话过长，prompts会失效，而且gpt会忘了之前在聊啥。
 
@@ -1264,7 +1262,6 @@ The animal didn’t cross the street because it was too tired
 技术层面：每次输入内容后，需要把整个对话列表（例如之前的100条对话）都传递给大模型进行运算。如果列表过多过长，大模型超出 token 上线，就会出现丢失内容（和人类思维类似，如果聊天内容很多，就会忘记了开始说过的话了）。
 
 参考：[https://learnprompting.org/zh-Hans/docs/basics/instructions](https://learnprompting.org/zh-Hans/docs/basics/instructions "https://learnprompting.org/zh-Hans/docs/basics/instructions")
-
 
 ### rag 是什么
 RAG 是 Retrieval-Augmented Generation 的缩写，“检索增强生成”。
@@ -1294,7 +1291,6 @@ RAG 是 Retrieval-Augmented Generation 的缩写，“检索增强生成”。
 4\. 把检索到的内容连同问题一起喂给大模型
 
 5\. 大模型基于这些资料生成回答
-
 
 ### Skill 是什么？怎么用
 **Skill（Agent Skill）​**：放在特定目录下的**指令 + 模板 + 参考资料**文件夹，用来教 AI「在什么场景下、按什么规范、用什么模板」来写代码。
@@ -1331,7 +1327,6 @@ xxx-skill/
 3. 点右上角**设置 → Skills**，能看到 `skills` 已被识别
 
 Copilot 识别到这些关键词 → 自动加载 `skills` → 按 `SKILL.md` 里的规则和模板生成代码
-
 
 ### Vibe Coding 介绍
 ## **为什么 Vibe Coding 突然火了？​**
@@ -1419,7 +1414,6 @@ assert not is_palindrome("hello")assert is_palindrome("level")
 
 未来，优秀程序员的重要能力，或许不再只是写出多少代码，而是提出更好的问题、构建更合理的约束，以及与 AI 高效协作，共同完成一个真正可交付的软件系统。
 
-
 ### Embedding
 前面使用大模型的技巧，主要还是基于大模型已有知识能力来解决问题。
 
@@ -1441,7 +1435,6 @@ assert not is_palindrome("hello")assert is_palindrome("level")
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/2026-01/image-1769585876799.webp)
 
-
 ### Fine tune
 提示工程中介绍了 few-shot 的方式指导大模型的输出。这是一种在大模型之上约束大模型输出的方式之一，但是如果我们对于模型的要求足够垂直，**就是要符合特定场景的要求进行回答**，比如大模型就是一个翻译模型，我输入中文，它只输出英文。
 
@@ -1453,7 +1446,6 @@ assert not is_palindrome("hello")assert is_palindrome("level")
 
 ![](https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/2026-01/image-1769585921353.webp)
 
-
 ### ReAct
 ReAct，就是 Reason+Action，翻译过来就是推理+行动。利用COT推理简单逻辑问题基本是没有问题，但是面对复杂的需要依赖更多事实信息的问题，就需要尝试在推理过程中，去获取更多帮助推理的知识和事实信息。
 
@@ -1464,7 +1456,6 @@ openai提供的api更新了function\_call，它就能够指定模型在对应的
 <img src="https://cloud.seatable.cn/workspace/81910/asset/b0de7002-5abf-48b9-b07b-ba7033be74a7/images/2026-01/image-1769585979947.webp" alt="" title="" width="568" height="483" />
 
 ​
-
 
 ### Agent 是什么
 Agent 智能体的发展
@@ -1478,7 +1469,6 @@ Agent 智能体的发展
 个体型智能体：就是能够利用感知、决策、行动这几个基本步骤来解决复杂问题，理论上只要给它一个目标，Agent就能够自动完成它。AutoGPT是一款拥有强大工具集的强大模型，并具有从错误中学习并不断纠正的能力。它采用推理、计划、批判、规划、执行的无限循环逻辑去执行任务最终以达到目标。
 
 社会型Agent（群体型Agent）：由不同的社会角色Agent构成，每个角色都专注于一个“职业”，使整体社会成为一个高效的动态稳定体。Generative Agents项目的灵感来自《TheSims 模拟人生》系列游戏, 25个拥有身份设定、模拟人类行为的Agents组成，构建了一个虚拟小镇。每个Agent在感知(Perceiving)和行动(Acting)之外，还有扩展的记忆(Memory)、规划(Planning)和反思(Reflection)三个子模块。 通过结合大语言模型与拟人的功能架构，使它们能够自由活动，真正模拟小镇的运作。
-
 
 ### Agent 架构
 一个基于AI大模型的Agent架构应该包括以下部分：
@@ -1495,7 +1485,6 @@ Agent 智能体的发展
 
 基于Agent概念和框架，AI大模型未来的发展大概率会出现各种智能Agent以及基于Agent集群的大型Agent。基于这些Agent，系统可以实现自动化，自适应性。而未来的应用及系统架构也可能逐渐发展成AI\_based system,也就是基于Agent展开的应用架构，这或许会颠覆现有的传统应用架构。
 
-
 ### 提示词注意点
 提示词注意事项
 
@@ -1507,14 +1496,12 @@ Agent 智能体的发展
 
 4、提供参考示例：给效果图，或者类似 Notion 的页面切换动画。
 
-
 ### 批量翻译
 把选中部分中的 msgid 后面的英文字符串，翻译成希腊语，填入 msgstr "" 中，其他的不要修改，空行不要删除，其他代码不要修改。
 
 按照实际测试，每次选中翻译的部分在100行左右（20句）太多上下文可能造成网络错误等问题，其他用户测试模型不超过1000句上下文。具体还取决于使用什么工具和模型。
 
 进阶：先使用脚本去除无关内容，这样可以减少上下文数量和干扰信息（数据清洗），这样就能支持更多的翻译字符串。
-
 
 ### 项目预设-预设集成第三方库
 将 package.json 中的 核心依赖 + 版本号 告诉 AI
@@ -1602,7 +1589,6 @@ Agent 智能体的发展
 
 ​
 
-
 ### 项目开发-基础组件开发
 #### 基础组件：使用 React Hooks 创建一个名为 \`TodoList\` 的组件
 
@@ -1653,7 +1639,6 @@ Agent 智能体的发展
 \- 测试异步数据获取
 
 \- 添加覆盖率报告配置
-
 
 ### 项目优化-性能优化
 #### 数据获取与处理
@@ -1714,7 +1699,6 @@ Agent 智能体的发展
 
 \- 示例用法：const \[theme, setTheme] = useLocalStorage('theme', 'light')
 
-
 ### 提示词的要点
 角色：希望模型扮演的角色（你是一个 python 程序员）
 
@@ -1725,7 +1709,6 @@ Agent 智能体的发展
 输入数据：您输入的内容或问题。（指定指令的格式）
 
 输出指示：指定您需要的输出类型或格式。（代码，图片，文本，视频等，字数长度格式等）
-
 
 ### GPT 是什么？
 GPT 全称 Generative Pre-trained Transformer
@@ -1746,7 +1729,6 @@ GPT 全称 Generative Pre-trained Transformer
 
 * GPT‑4：1.8 万亿（MoE）​
 
-
 ### 中国的ChatGPT
 [https://www.bilibili.com/video/BV1814y1F7Rk/](https://www.bilibili.com/video/BV1814y1F7Rk/ "https://www.bilibili.com/video/BV1814y1F7Rk/")
 
@@ -1760,7 +1742,6 @@ GPT 全称 Generative Pre-trained Transformer
 
 ​
 
-
 ### ChatGPT整合进Office
 微软把 ChatGPT 内置到了 Office，可以根据用户指令，自动生成 Word，生成 PPT，然后对某些细节进行微调，同时也支持会议总结等智能办公体系。
 
@@ -1768,12 +1749,10 @@ GPT 全称 Generative Pre-trained Transformer
 
 类似智能手机取代传统的钟表，照相机等功能，AI 助手可以取代秘书助理等多个辅助工作。
 
-
 ### AI绘画-启动/修复/更新/模型下载管理
 一个 AI 绘画的工具（Windows 版本），2026年看看能否搞一个最新版本的工具
 
 [https://www.bilibili.com/video/BV1ne4y1V7QU/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1ne4y1V7QU/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1ne4y1V7QU/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
-
 
 ### 让ChatGPT带我练7天
 [https://www.bilibili.com/video/BV1wT411e7Bx/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1wT411e7Bx/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1wT411e7Bx/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -1783,7 +1762,6 @@ GPT 全称 Generative Pre-trained Transformer
 AI 根据已有的很多答案，给出一个概率最高的答案，不一定适合每一个人（例如让普通人锻炼蝶泳等高难度动作）
 
 解决方案：给 AI 预设（你是一个健身教练），给自己预设（我是一个0基础的普通人，年龄，身体素质），然后不断调整细节。AI 可以很好的完成 90% 的重复工作，剩下的 10% 需要专业人员进行微调，短期内无法取代 100% 满足的健身教练，也很难取代健身之外的各种情绪价值。
-
 
 ### 9 个插件实例自动完成任务
 [https://www.bilibili.com/video/BV1Sk4y1x7r2/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1Sk4y1x7r2/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1Sk4y1x7r2/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -1796,12 +1774,10 @@ AI 根据已有的很多答案，给出一个概率最高的答案，不一定�
 
 自己可以尝试使用 chatGPT 的插件。
 
-
 ### 学会如何把ChatGPT接入Siri
 [https://www.bilibili.com/video/BV1G24y1n76y/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1G24y1n76y/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1G24y1n76y/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
 chatGPT 和 Siri 进行组合后，可以辅助更好的调用 Siri
-
 
 ### 王炸级的AI工具
 [https://www.bilibili.com/video/BV1Bv4y1L79V/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1Bv4y1L79V/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1Bv4y1L79V/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -1811,7 +1787,6 @@ AI绘画、AI写作、代码、语音生成，现在支持的 AIGC 很多方面
 个人实际使用中，AI 调用都需要额外收费，那么这部分收费是否能获得足够的工作回报？这是个值的思考的问题
 
 （例如微软的 Azure AI 可以生成用户配音，那么这些做成短视频，能否获得预期的回报？）
-
 
 ### 30个AI工具可以让AI帮你干活
 [https://www.bilibili.com/video/BV1m54y1g7CP/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1m54y1g7CP/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1m54y1g7CP/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -1834,7 +1809,6 @@ AI绘画、AI写作、代码、语音生成，现在支持的 AIGC 很多方面
 
 11.AI换脸：<https://deepfakesweb.com/；https://faceswap.dev/；>
 
-
 ### 在家训练使用轻量级低成本 chatGPT
 [https://www.bilibili.com/video/BV1H84y1J79h/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1H84y1J79h/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1H84y1J79h/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -1846,14 +1820,12 @@ AI绘画、AI写作、代码、语音生成，现在支持的 AIGC 很多方面
 
 看未来能否在 ollama 上本地部署对应的大模型
 
-
 ### AI-绘画
 让 AI 生成1张图片，经过100次迭代后，最后就变成了大众脸
 
 [https://www.bilibili.com/video/BV1Lg4y1E7nr/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1Lg4y1E7nr/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1Lg4y1E7nr/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
 AI 根据用户的反馈确定回答答案的正确与否，那么最后审美就趋近于大众脸（开源公共的 AI）
-
 
 ### AI 绘画
 ChatGPT + Midjourney画一幅水墨画
@@ -1868,7 +1840,6 @@ Midjourney：<https://www.midjourney.com/>
 
 目前的情况，还是通过不同的软件分步骤进行描述：使用通用 ChatGPT 把想法转换成具体的实现细节，然后通过专门的 AI，把具体细节文字实现成多媒体，这样就实现了 AIGC 创作效果。
 
-
 ### AI-绘画
 [https://www.bilibili.com/video/BV1kN4y1N7Pf/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1kN4y1N7Pf/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1kN4y1N7Pf/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
@@ -1878,12 +1849,23 @@ AI 绘画的结果，取决于提示词的准确性（AI 产品经理课程中�
 
 对于热门的关键词比较好画，对于冷门的领域和词汇，AI 发挥的不是很稳定。
 
-
 ### AI-绘画
 AI 可以完成多种风格的绘画创作，包括进一步的视频
 
 [https://www.bilibili.com/video/BV1X24y1n77u/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1X24y1n77u/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1X24y1n77u/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
 
+### AI 产品的思考
+目前市场上有很多 AI 工具，从产品功能和开发维护成本进行分析：
+
+1、产品功能：
+
+如果某个产品功能是不可或缺的（例如写代码，写小说），同行业垄断地位，这个持续发展更好。如果某个产品功能是锦上添花（例如将视频提取主要内容，或者根据文本生成短视频），如果是大厂免费的还行，如果是付费的那么成本不一定行。
+
+2、开发维护成本：
+
+这里主要是说上线后，调用自己的大模型和服务器，还是调用其他的 API？个人觉得如果单纯套壳，调用其他的 API 实现的产品，那么实现成本比较高，这种后期很难盈利。如果是个人的模型和服务器，这个成本小一点。
+
+总结：个人还是使用 AI 工具，直接开发 AI 工具对于小公司成本高，在服务器上部署自己的模型效果不尽人意，调用其他的 API 成本高昂。
 
 ### ChatGPT 牛X在哪
 [https://www.bilibili.com/video/BV1rj41137cr/?vd\_source=2d5bdee7ea59486ed4aa4a9b10020224](https://www.bilibili.com/video/BV1rj41137cr/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224 "https://www.bilibili.com/video/BV1rj41137cr/?vd_source=2d5bdee7ea59486ed4aa4a9b10020224")
@@ -1899,7 +1881,6 @@ AI 可以完成多种风格的绘画创作，包括进一步的视频
 1、如何用 AI 去减少人的工作，例如洗衣服？
 
 2、如何去搞懂 AI 不能做的部分，例如晾衣服？或者说洗衣工就被淘汰了？
-
 
 ### GPT4为何会颠覆现有工作流
 50分钟长视频
@@ -1927,7 +1908,6 @@ ChatGPT的本质功能是“单字接龙”（自回归生成），即依据任�
 三、社会冲击与核心价值
 ChatGPT的里程碑意义并非产品本身，而是验证了大语言模型的可行性，推动全球布局该技术。大语言模型的核心价值在于精通语言且存储海量人类知识，能大幅提升群体协作中“创造、继承、应用知识”的语言处理效率，可应用于搜索、办公、教育、开发、客服等全行业场景。它也对现有人才培养模式提出挑战：传统“传授既有知识”的教育模式已难以适应时代，未来需转向培养学习能力和创造能力，以应对技术变革带来的就业市场变化。
 
-
 ### 向量数据集
 向量数据集：全是数字数组向量，专门给 AI 做检索、匹配、聚类
 
@@ -1942,7 +1922,6 @@ ChatGPT的里程碑意义并非产品本身，而是验证了大语言模型的�
 4. **语义搜索：​**不搜关键词，搜 “意思相近” 的内容
 
 **向量数据集**是你手里的原始数据（很多向量），**Milvus** 是专门存、查这些向量的**向量数据库。​**
-
 
 ### Milvus 大模型向量数据库
 **Milvus** 指的是通过 python 操作 **Milvus**—— 专为 AI 打造的**开源高性能向量数据库，​专门用来存和查 “特征向量” 的数据库**。
@@ -1980,7 +1959,6 @@ coll.search(data=[query_vec], anns_field="embedding", limit=5)
 * **MySQL/PostgreSQL**：存结构化数据，**精确匹配、范围查询**。
 
 * **Milvus（向量库）​**：存**高维向量**，做**相似性匹配（近似最近邻）​**。
-
 
 ### AstrBot
 #### 用途
@@ -2024,14 +2002,12 @@ docker-compose up -d
 
 ​
 
-
 ### openclaw
 OpenClaw 龙虾是一款**面向多模态交互、端云协同的开源智能交互引擎**，核心定位是 “轻量化、可扩展的智能硬件交互底座”，其覆盖端侧（Android/iOS/ 嵌入式）、云端、协议层全链路，官网明确了其 “为智能设备提供低延迟、私有化的多模态交互能力” 的核心目标。
 
 通俗解释：传统的 AI 助手只能输出文字类型，OpenClaw 可以直接操作应用（阅读邮件并自动回复），功能更强大，就是非常好用的个人助手。
 
 2026 年现象级 AI 项目，全平台可自托管个人全能 AI 助手，支持 WhatsApp/Telegram/ 微信等所有聊天工具调用，能自主完成代码调试、邮件管理、日历规划、航班值机、文件操作等复杂任务，支持本地 / 云端大模型对接，隐私优先
-
 
 ### build-your-own-x
 #### 用途
@@ -2040,7 +2016,6 @@ OpenClaw 龙虾是一款**面向多模态交互、端云协同的开源智能交
 
 学习资料的集合
 
-
 ### public-apis
 #### 用途
 
@@ -2048,40 +2023,28 @@ OpenClaw 龙虾是一款**面向多模态交互、端云协同的开源智能交
 
 无需认证 / 低认证门槛，开发快速对接第三方服务的必备工具
 
-
 ### free-programming-books
 全网最大的免费编程电子书合集，覆盖上百种语言 / 技术，含英、中、日等多语种，从入门到进阶全阶段资源
-
 ### developer-roadmap
 开发者职业发展路线图，涵盖前端、后端、AI、DevOps、数据工程师等所有岗位，清晰标注学习路径、技术栈和进阶方向，支持交互式查看
-
 ### system-design-primer
 系统设计入门与面试必备教程，包含大型分布式系统设计核心原理、经典案例（如抖音、淘宝架构）、Anki 记忆卡片，适配大厂面试
-
 ### coding-interview-university
 计算机科学完整学习计划，对标大厂算法 / 面试要求，涵盖数据结构、算法、网络、操作系统等核心知识点，从零基础到工程师的全套指南
-
 ### prompts.chat
 原 Awesome ChatGPT Prompts，全球最大 AI 提示词社区，汇集 ChatGPT/Claude/Gemini 等所有大模型的高质量提示词，支持私有化部署，可自定义企业 / 个人专属提示词库
-
 ### system-prompts-and-models-of-ai-tools
 聚合 30 + 热门 AI 编程工具（Claude Code/Devin AI/Cursor 等）的原生系统提示词 + 内部模型配置，可直接定制 AI 助手行为，是 AI 开发和调优的核心资源
-
 ### Stable Diffusion
 经典文本生成图像扩散模型，支持本地部署，可将文字描述转化为高质量图片 / 视频，适配设计、创作、AI 视觉等场景，支持自定义模型和插件
-
 ### OpenBB
 开源金融数据平台，为分析师、量化交易者、AI 智能体提供股票、期货、外汇等全市场数据，支持可视化分析、API 对接和自动化交易策略开发
-
 ### Deer-Flow 2.0
 字节跳动开源工业级 AI Agent 调度框架，被称为 “AI 操作系统”，支持子智能体编排、持久化记忆、沙箱隔离，可处理分钟 / 小时级长路径复杂任务（如电商运营、数据分析、自动化测试）
-
 ### pi-mono
 轻量级 AI Agent 工具包，集成 CLI/TUI/Web UI，提供统一的大模型 API 接入层，支持快速部署自定义智能体，适配中小项目和开发者快速开发
-
 ### Agent-Skills-for-Context-Engineering
 AI 智能体上下文管理核心技能库，专为多智能体架构、生产级 Agent 系统设计，解决复杂场景下的上下文传递、优化和调试问题
-
 ### [文章] 用 Skill 跑通需求+开发全流程
 作者：腾讯企业微信团队
 
@@ -2224,5 +2187,4 @@ skills/mailplugin-feature-dev/
 如果需求经常变动，那么维护这个 skill 本身就很繁琐，需要一定工作量。
 
 实际开发中，就是把复杂的需求，切成明确的工作流，然后使用 AI 逐步实现，分布进行验证即可。
-
 

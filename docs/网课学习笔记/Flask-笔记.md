@@ -10,6 +10,25 @@
 
 练习代码链接：[https://github.com/Michael18811380328/HelloPython/tree/master/docs/05-flask/netease](https://github.com/Michael18811380328/HelloPython/tree/master/docs/05-flask/netease "https://github.com/Michael18811380328/HelloPython/tree/master/docs/05-flask/netease")
 
+​
+
+《Flask》笔记总结
+
+这份笔记从 Flask 入门逐步延伸到数据库应用和项目架构，主要包括以下部分：
+
+1\. 开发环境与基础入门：介绍 Python、虚拟环境、Flask 和 IDE 的准备，以及 Flask 应用的创建、运行、调试和配置。
+
+2\. 路由与视图：涵盖 URL 路由、动态参数、URL 生成与重定向、HTTP 请求方法，以及静态文件配置，说明请求如何映射到视图函数。
+
+3\. Jinja2 模板：介绍模板渲染和数据传递、条件与循环、过滤器、模板继承、静态资源引用及 HTML 转义，用于组织动态网页内容。
+
+4\. 数据库操作：先以 SQLite3 展示数据库初始化、连接、查询和关闭，再转向 MySQL 与 Flask-SQLAlchemy，介绍 ORM 模型映射、CRUD、外键关系和数据库迁移。
+
+5\. HTTP 请求与应用状态管理：整理 request、response、session、Cookie、全局对象 g、消息闪现、日志记录和错误处理等 Flask 常见机制。
+
+6\. 项目实践与架构设计：以用户注册登录、文章发布、搜索和评论等问答平台需求为背景，梳理 Flask 项目目录、配置管理、蓝图拆分和避免循环引用等组织方式。
+
+整体学习路径是：搭建环境 → 理解路由与模板 → 掌握请求处理 → 接入数据库 → 组织完整项目。
 
 ### 0.1 安装 python
 MacOS
@@ -19,7 +38,6 @@ MacOS
 Windows
 
 没有 Python 环境。需要下载安装，配置环境变量（python pip easy-install）这里需要设置 python 的环境变量和 pip 的环境变量，打开计算机-属性-高级属性-设置环境变量-增加环境变量, 名称是 PATH 属性是文件路径 C:/Python27;C:/Python27/Scripts，设置环境变量后，在 cmd 中可以查看 python 和 pip 的版本号，验证安装。
-
 
 ### 0.2 安装虚拟环境 virtualenv
 不同项目依赖的 python 版本不同，依赖第三方库不同，所以需要不同的 python 虚拟环境，虚拟环境会避免版本冲突。
@@ -54,7 +72,6 @@ deactivate
 
 ​
 
-
 ### 0.3 安装 flask
 flask 版本兼容问题：视频教程的版本和最新的版本不一样，注意兼容（python 和 flask 版本）
 
@@ -73,16 +90,13 @@ print flask.__version__
 
 ​
 
-
 ### 0.4 安装 IDE
 可以使用 pycharm sublime Vscode 等
-
 
 ### 第一章 URL 和 View
 URL 路由
 
 View 视图
-
 
 ### 1.1 hello flask
 第一次创建项目的时候，在 pycharm需要添加虚拟环境，选择虚拟环境中的 python 执行文件
@@ -116,7 +130,6 @@ if __name__ == '__main__':
 
 ​
 
-
 ### 1.2 debug
 app.run(debug=True) 打开调试模式
 
@@ -141,7 +154,6 @@ app.config.from_object(config)
 ```
 
 ​
-
 
 ### 1.3 URL 传参
 1、可以在 URL 中传参，从路由中获取参数。参数需要放在尖括号中，视图函数中参数和原始参数名称相同。
@@ -180,7 +192,6 @@ def hello(name=None):
 ```
 
 ​
-
 
 ### 1.4  URL 跳转
 可以在一个视图函数中，传入其他视图函数，返回对应的 URL
@@ -224,7 +235,6 @@ url_for('static', filename='style.css')    # 静态文件地址，返回/static/
 ```
 
 ​
-
 
 ### 1.5 页面重定向和跳转
 实际使用: 用户未登录时，跳转（重定向）到登录界面
@@ -273,7 +283,6 @@ def index():
 
 \`redirect()\`的第二个参数时HTTP状态码，可取的值有301, 302, 303, 305和307，默认即302（为什么没有304？留给大家去思考）。
 
-
 ### 1.6 路由设置 HTTP 请求方法
 在路由函数的第二个参数中，加入路由对应的 HTTP 方法。
 
@@ -309,7 +318,6 @@ def settting():
 
 ​
 
-
 ### 1.7 服务器配置
 app.run() 函数中增加配置（主机，端口，调试， 静态文件位置）
 
@@ -330,7 +338,6 @@ if __name__ == '__main__':
 
 否则关闭终端后，本地服务器还在运行，可能影响其他的本地服务器。
 
-
 ### 1.8 静态文件位置
 Flask 的风格是将所有静态文件放在 ”static”子目录下。并且在代码或模板中，使用\`url\_for('static')\`来获取静态文件目录。
 
@@ -342,7 +349,6 @@ app = Flask(__name__, static_folder='files')
 
 ​
 
-
 ### 第二章 Jinja2 模板
 Flask 的模板功能，是基于Jinja2模板引擎实现的
 
@@ -351,7 +357,6 @@ Flask 的模板功能，是基于Jinja2模板引擎实现的
 变量或表达式由\`{{ }}\`修饰，而控制语句由\`{% %}\`修饰，其他的代码，就是我们常见的HTML。
 
 django 模板也是类似语法。
-
 
 ### 2.1 模板渲染和传参
 模板放在 templates 路径下
@@ -362,10 +367,8 @@ django 模板也是类似语法。
 
 模板传参：render\_template 函数中第二个参数进行传参；在模板中使用变量需要 {{ 参数 }}
 
-
 ### 2.2 模板中访问属性和字典
 访问模型中的属性或者字典。使用点语法或者中括号可以获取值。
-
 
 ### 2.3 条件语句
 条件语句
@@ -381,7 +384,6 @@ django 模板也是类似语法。
 ```
 
 and or not 逻辑操作
-
 
 ### 2.4 循环语句
 #### 遍历字典
@@ -426,7 +428,6 @@ Jinja2 模板中的使用
 ```
 
 ​
-
 
 ### 2.5 过滤器
 过滤器介绍和语法：过滤器处理原始变量。
@@ -476,7 +477,6 @@ trim 删除字符串前后的空白字符串&#x20;
 string 将变量转换成字符串
 
 wordcount(string) 计算一个长字符串中单词的个数
-
 
 ### 2.6 模板继承和 block 实现
 python 类的继承
@@ -532,7 +532,6 @@ jinja2 继承，子模板使用 extends 继承父模板
 
 ​
 
-
 ### 2.7 URL链接和加载静态文件
 使用 URL\_for 获取对应视图函数的URL，link 标签可以直接获取对应的资源
 
@@ -543,7 +542,6 @@ jinja2 继承，子模板使用 extends 继承父模板
 ```
 
 ​
-
 
 ### 2.8 html 自动转义
 模板语法中会遇到把变量插入到 HTML 中
@@ -572,12 +570,10 @@ def index():
 
 Markup 还有很多方法，比如\`escape()\`呈现HTML标签, \`striptags()\`去除HTML标签。
 
-
 ### 第三章 SQLite3 数据库
 SQLite3 是 python3 内置的轻量化数据库，适合小项目，不需要额外配置，所以这里使用 SQLite3 为基本案例。
 
 ​
-
 
 ### 3.1 初始化数据库
 以基本的用户登录为例：
@@ -607,7 +603,6 @@ sqlite3 db/user.db < init.sql
 
 ​
 
-
 ### 3.2 配置连接参数
 config.py
 
@@ -628,7 +623,6 @@ app.config.from_object('config')
 
 ​
 
-
 ### 3.3 建立连接
 使用上下文装饰器，我们在\`before\_request()\`里建立数据库连接，它会在每次请求开始时被调用；
 
@@ -641,7 +635,6 @@ def before_request():
 ```
 
 ​
-
 
 ### 3.4 查询数据
 通过模板提交表单
@@ -680,7 +673,6 @@ def login():
 
 ​
 
-
 ### 3.5 关闭链接
 使用上下文编辑器
 
@@ -696,10 +688,8 @@ def teardown_request(exception):
 
 在\`teardown\_request()\`关闭数据库连接
 
-
 ### 第四章 网络请求
 这部分介绍 flask 网络请求相关概念
-
 
 ### 4.1 请求 request
 引入 flask 包中的request对象，就可以直接在请求函数中直接使用该对象了。
@@ -739,7 +729,6 @@ templates目录下，添加”login.html”文件
 在上例中，如果提交的表单中不存在`user`项，则会返回一个`KeyError`，你可以不捕获，页面会返回400错误（想避免抛出这`KeyError`，你可以用`request.form.get('user')`来替代）。
 
 而`request.args.get()`方法则可以获取”Get”请求URL中的参数，该函数的第二个参数是默认值，当URL参数不存在时，则返回默认值。
-
 
 ### 4.2 会话 session
 会话 session 可以用来在服务器端，保存当前请求的一些状态，以便于在请求之前共享信息。
@@ -783,7 +772,6 @@ def logout():
 
 ​
 
-
 ### 4.3 响应 response
 在之前的例子中，请求的响应我们都是直接返回字符串内容，或者通过模板来构建响应内容然后返回。
 
@@ -806,7 +794,6 @@ def login():
 ```
 
 打开浏览器调试，在”Get”请求用户未登录状态下，你会看到响应头中有一个`key`项。`make_response`方法就是用来构建`response`对象的，第二个参数代表响应状态码，缺省就是”200”。
-
 
 ### 4.4 日志 log
 错误处理日志。
@@ -843,7 +830,6 @@ app.logger.addHandler(error_log)
 上例中，我们在本地目录下创建了两个日志文件，分别是”server.log”记录所有级别日志；”error.log”只记录错误日志。我们分别给两个文件不同的内容格式。另外，我们使用了\`TimedRotatingFileHandler\`并给了参数\`D\`，这样日志每天会创建一个新的文件，并将旧文件加日期后缀来归档。
 
 你还可以将错误信息发送邮件。更详细的日志使用可参阅官方。
-
 
 ### 4.5 消息闪现
 “Flask Message”是一个很有意思的功能，一般一个操作完成后，我们都希望在页面上闪出一个消息，告诉用户操作的结果。用户看完后，这个消息就不复存在了。Flask提供的\`flash\`功能就是为了这个。（toaster）
@@ -923,7 +909,6 @@ layout模板部分可改为
 
 ​
 
-
 ### 4.6 错误处理 error
 使用`abort()`函数可以直接退出请求，返回错误代码：
 
@@ -974,12 +959,10 @@ def exception():
 
 ​
 
-
 ### 4.7 全局对象g
 `flask.g`是Flask一个全局对象，这里有点容易让人误解，其实`g`的作用范围，就在一个请求（也就是一个线程）里，它不能在多个请求间共享。你可以在`g`对象里保存任何你想保存的内容。
 
 一个最常用的例子，就是在进入请求前，保存数据库连接。
-
 
 ### 4.8 Cookie
 提到了Session，当然也要介绍Cookie喽，毕竟没有Cookie，Session就根本没法用。
@@ -1011,12 +994,10 @@ def login():
 
 在请求中，`request.cookies`对象就是一个保存了浏览器Cookie的字典，使用其`get()`函数就可以获取相应的键值。
 
-
 ### 第五章 SQLAlchemy 数据库
 之前我们介绍了连接内置数据库的 sqlite3
 
 实际通常需要功能更强大的 mysql 数据库
-
 
 ### 5.1 安装 MYSQL 服务
 目的是启动 mysql 服务，安装方式有很多：
@@ -1026,7 +1007,6 @@ def login():
 * Windows 安装：需要根据提示安装 MicroSoft C++, .net Framework 开发库，在安装对话框中输入初始密码，具体参考 database-mysql 安装文件
 
 * docker 容器安装
-
 
 ### 5.2 安装 mysql-python 中间件
 Python 操作 MySQL 驱动
@@ -1048,7 +1028,6 @@ pip install pymysql
 ```
 
 ​
-
 
 ### 5.3 flask-sqlalchemy 介绍
 #### SQLAlchemy
@@ -1114,7 +1093,6 @@ update(comment1)
 
 我们操作数据库就类似操作对象，很方便；这是一个数据库的映射
 
-
 ### 5.4 flask-sqlalchemy 连接数据库
 Flask-SQLAlchemy 连接 MySQL
 
@@ -1175,7 +1153,6 @@ with db.engine.connect() as conn:
 >
 > 5. 使用`with`语句的好处是会自动管理连接的关闭，即使发生错误，也能确保连接被正确释放
 
-
 ### 5.5 ORM 模型与表的映射
 我们用 Flask-SQLAlchemy 来创建一个 User 模型，示例代码如下。
 
@@ -1198,7 +1175,6 @@ db.create_all()
 在这个 User 模型中：id 是 db.Integer 类型，在数据库中将表现为整形，并且传递 primary\_key=True 参数来指定 id 作为主键，传递 autoincrement=True 来设置 id 为自增长。username 和 password，我们分别指定其类型为 db.String 类型，在数据库中将表现为 varchar 类型，并且指定其最大。
 
 调用`db.create_all()`创建所有定义的数据库表。
-
 
 ### 5.6 ORM 模型的 CRUD 操作
 **使用面向对象的方法，实现 SQL 中的增删改查**
@@ -1299,7 +1275,6 @@ def delete_user():
 
 ​
 
-
 ### 5.7 ORM 外键与表关系
 MySQL 关系型数据库一个强大的功能，就是多个表之间可以建立关系。比如文章表中，通常需要保存作者数据，但是我们不需要直接把作者数据放到文章表中，而是通过外键引用用户表。这种强大的表关系，可以存储非常复杂的数据，并且可以让查询非常迅速。
 
@@ -1388,7 +1363,6 @@ class Article(db.Model):
 
 在 Article 表中，增加 back\_ref="articles"，这样不需要在 User 表中增加关联关系。这个好处是简单，只需要一行代码。缺点是：如果表很多，关联关系很复杂，容易找不到另一个关联的表（User.article 找不到）。
 
-
 ### 5.8 flask-migrate 迁移ORM模型
 之前使用 db.create\_all() 适合日常测试，当 SQL 语句需要更改（字段增减），这种方式不合适后续更新。
 
@@ -1416,7 +1390,6 @@ migrate = Migrate(app, db)
 
 3、flask db upgrade: 执行迁移脚本，将 ORM 中的更改应用到 MySQL数据库中
 
-
 ### 产品需求分析
 需求分析——一个基础的用户注册、登录、发帖、评论的站点
 
@@ -1427,7 +1400,6 @@ migrate = Migrate(app, db)
 3. **用户登录页面​**：供已注册用户输入邮箱和密码，验证身份后登录网站，登录成功后可享受如发布问答等更多权限的操作。
 
 4. **发布问答页面​**：登录后的用户可以在此页面输入问答标题和内容，点击 “发布” 按钮，将自己的问题或分享的知识发布到论坛中，与其他用户交流。
-
 
 ### 问答平台项目结构搭建
 不同框架的架构对比：
@@ -1585,5 +1557,4 @@ app.register_blueprint(user_bp)
 ```
 
 使用 AI 帮助可以自己尝试搭建基本功能。
-
 

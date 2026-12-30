@@ -1,6 +1,6 @@
 # CSS笔记 
 
- 2026-8-17
+ 2026-12-30
 
  原始笔记链接：https://cloud.seatable.cn/dtable/external-links/59b453a8639945478de2/
 
@@ -102,25 +102,25 @@ metaEl.setAttribute('content', `width=device-width,user-scalable=no,initial-scal
 ## 0112 css 中动画有哪些？
 
 
-1. **渐变（Transition）​**：可以设置元素的样式属性在一定时间内逐渐变化，常用于 hover、点击等效果。
+**渐变（Transition）​**：可以设置元素的样式属性在一定时间内逐渐变化，常用于 hover、点击等效果。
 
-2. **关键帧动画（Keyframes）​**：可以定义一个动画的关键帧，并通过 animation 属性应用到元素上，常用于复杂的动画效果。
+**关键帧动画（Keyframes）​**：可以定义一个动画的关键帧，并通过 animation 属性应用到元素上，常用于复杂的动画效果。
 
-3. **动画（Animation）​**：可以定义一个动画的名称、持续时间、迭代次数等属性，并通过 animation 属性应用到元素上。
+**动画（Animation）​**：可以定义一个动画的名称、持续时间、迭代次数等属性，并通过 animation 属性应用到元素上。
 
-4. **旋转（Rotate）​**：可以设置元素在 X、Y、Z 轴上的旋转角度，常用于创建 3D 效果。
+**旋转（Rotate）​**：可以设置元素在 X、Y、Z 轴上的旋转角度，常用于创建 3D 效果。
 
-5. **缩放（Scale）​**：可以设置元素的缩放比例，常用于创建放大、缩小等效果。
+**缩放（Scale）​**：可以设置元素的缩放比例，常用于创建放大、缩小等效果。
 
-6. **移动（Translate）​**：可以设置元素在 X、Y、Z 轴上的移动距离，常用于创建移动、滑动等效果。
+**移动（Translate）​**：可以设置元素在 X、Y、Z 轴上的移动距离，常用于创建移动、滑动等效果。
 
-7. **倾斜（Skew）​**：可以设置元素在 X、Y 轴上的倾斜角度，常用于创建倾斜、扭曲等效果。
+**倾斜（Skew）​**：可以设置元素在 X、Y 轴上的倾斜角度，常用于创建倾斜、扭曲等效果。
 
-8. **透视（Perspective）​**：可以设置元素的透视效果，常用于创建 3D 效果。
+**透视（Perspective）​**：可以设置元素的透视效果，常用于创建 3D 效果。
 
-9. **动画延迟（Animation-Delay）​**：可以设置动画的延迟时间，常用于创建延迟动画效果。
+**动画延迟（Animation-Delay）​**：可以设置动画的延迟时间，常用于创建延迟动画效果。
 
-10. **动画迭代（Animation-Iteration-Count）​**：可以设置动画的迭代次数，常用于创建循环动画效果。
+**动画迭代（Animation-Iteration-Count）​**：可以设置动画的迭代次数，常用于创建循环动画效果。
 
    
 ## 0137 css 使用 3D 渲染原理
@@ -281,15 +281,15 @@ MDN: 元素根据正常文档流进行定位，然后相对它的\_最近滚动�
 ## 0339 rem 布局是什么
 
 
-<https://www.runoob.com/w3cnote/px-em-rem-different.html> 
+<https://www.runoob.com/w3cnote/px-em-rem-different.html>
 
 * px是固定的单位长度（像素），一旦设置了就无法随页面的大小而适应改变。
 * em是相对长度单位，比px更具灵活性，em的长度是相对于父元素
 * rem的长度是相对于根元素，也就是html的字体大小
 
-如果不需要兼容多种分辨率的设备，直接使用 px 固定写法即可。如果兼容多种设备，尺寸都是字体的倍数，那么可以使用 rem 等单位。
+如果不需要兼容多种分辨率的设备，直接使用 px 固定写法即可。
 
-
+如果兼容多种设备，尺寸都是字体的倍数，那么可以使用 rem 等单位（例如统一设置网页的字号是大中小，然后可以整体切换字号，便于不同年龄的预览效果）。
 
    
 ## 0879 inset: 0; 是什么意思
@@ -432,6 +432,7 @@ SASS ，可以安装一个 koala 软件进行编译（避免中文路径）。
 
 ```html
 <link rel="stylesheet/less" href="./css/test.less" />
+
 <script src="./js/less.js"></script>
 ```
 
@@ -587,9 +588,9 @@ stroke-width=1 也不是有效的 CSS 语法，第一个需要改成 stroke-widt
 
 tailwind (顺风) 是一个 UI 框架，类似 reactstrap 部分 css 功能
 
-！！！注意：下面，2026年最新版本是 4.2 版本，看文档是否是最新版
+！！！注意：下面，2026年最新版本是 4.3 版本，看文档是否是最新版
 
-英文文档(V4.2)：[https://tailwindcss.com/](https://tailwindcss.com/ "https://tailwindcss.com/") 针对不同框架（vite 或者 CDN 提供了不同的安装和编译方式）
+英文文档(V4.3)：[https://tailwindcss.com/](https://tailwindcss.com/ "https://tailwindcss.com/") 针对不同框架（vite 或者 CDN 提供了不同的安装和编译方式）
 
 中文链接（v3.4.17）：[https://www.tailwindcss.cn/docs/installation](https://www.tailwindcss.cn/docs/installation "https://www.tailwindcss.cn/docs/installation")
 
@@ -597,7 +598,7 @@ tailwind (顺风) 是一个 UI 框架，类似 reactstrap 部分 css 功能
 
 优点：简单易操作，不需要 webpack 预编译预定义样式，基本的样式就足够美观；使用 AI 可以很好的写样式，可以快速简介的完成 HTML 的编辑。
 
-缺点：需要记住具体样式对应的类名；css 简洁了，HTML 中的类名就很长；适合通用样式，不适合具体特殊样式（例如5px）。
+缺点：需要记住具体样式对应的类名；css 简洁了，HTML 中的类名就很长；适合通用样式，不适合具体特殊样式（例如5px）；适合使用 AI 进行编码（能记住各种类名）
 
    
 ## 0247 如何实现文本超出显示省略号

@@ -1,6 +1,6 @@
 # svg笔记 
 
- 2026-8-17
+ 2026-12-30
 
  原始笔记链接：https://cloud.seatable.cn/dtable/external-links/59b453a8639945478de2/
 
@@ -97,18 +97,6 @@ svg 它是 SVG 文档的根标签，用来定义一个 SVG 图像区域。可以
 * `height`：定义了 viewBox 的高度。
 
 viewBox="0 0 100 100" 构建了一个从 `(0, 0)` 开始，宽高均为 100 的虚拟画布（类似视口尺寸）
-
-   
-## 0833 text 标签
-
-
-设置文本的内容、位置、字体、大小、颜色
-
-```html
-<text x="50" y="50" font-family="Arial" font-size="20" fill="black">Hello, SVG!</text>
-```
-
-​
 
    
 ## 0832 svg 常用图形标签

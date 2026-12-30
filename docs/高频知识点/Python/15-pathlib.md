@@ -1,23 +1,20 @@
 ## 15-pathlib
 
-**库**：`pathlib`（Python 3.4+ 内置，若需第三方增强可考虑 `pyfilesystem2`）
+**库**：`pathlib`（Python 3.4+ 内置）
 
-* **功能**：`pathlib` 提供面向对象的文件系统路径操作，简洁直观；`pyfilesystem2` 则支持多种文件系统（本地、FTP、S3 等）的统一操作接口。这里以 `pathlib` 为例（内置，使用广泛）。
+**功能**：`pathlib` 提供面向对象的文件系统路径操作，简洁直观；
 
-* **PyPI**：（`pathlib` 内置，`pyfilesystem2` 为 <https://pypi.org/project/pyfilesystem2/>）
+**推荐使用**：`pathlib` 推荐
 
-* **GitHub**：（`pyfilesystem2` 为 <https://github.com/PyFilesystem/pyfilesystem2>）
+**案例**
 
-* **推荐使用**：`pathlib` 推荐，`pyfilesystem2` 按需推荐。
-
-* **案例**（`pathlib`）：
-
-​
-
-```text
+```python
 from pathlib import Path
+
 p = Path('.')
-print(list(p.glob('*.py')))  # 列出当前目录下所有 .py 文件
+
+# 列出当前目录下所有 .py 文件
+print(list(p.glob('*.py'))) 
 ```
 
 ​
